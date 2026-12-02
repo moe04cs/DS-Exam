@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Science Exam Question Bank</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono for math/formulas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              mono: ["JetBrains Mono", "monospace"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col"
+  >
+    <!-- Top Navigation & Header -->
+    <header
+      class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm"
+    >
+      <div
+        class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-lg shadow-sm"
+          >
+            DS
+          </div>
+          <div>
+            <h1 class="text-xl font-bold text-slate-900 tracking-tight">
+              Data Science Question Bank
+            </h1>
+            <p class="text-xs text-slate-500">
+              Interactive Exam Prep &amp; JSON Study Manager
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button
+            id="resetQuizBtn"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 text-sm font-medium transition-colors cursor-pointer"
+          >
+            <svg
+              class="w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"
+              />
+            </svg>
+            Reset Quiz
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main
+      class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6"
+    >
+      <!-- Controls & Live Score Bar -->
+      <section
+        class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm space-y-4"
+      >
+        <div
+          class="flex flex-col md:flex-row md:items-center justify-between gap-4"
+        >
+          <!-- Topic Filter -->
+          <div class="flex-1 min-w-0">
+            <label
+              for="topicFilter"
+              class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5"
+            >
+              Filter by Chapter / Slide
+            </label>
+            <select
+              id="topicFilter"
+              class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+            >
+              <option value="ALL">All Topics</option>
+            </select>
+          </div>
+
+          <!-- Shuffle Toggle -->
+          <div
+            class="flex items-center justify-between md:justify-end gap-3 pt-2 md:pt-5"
+          >
+            <span class="text-sm font-medium text-slate-700"
+              >Shuffle Questions</span
+            >
+            <button
+              id="shuffleToggle"
+              type="button"
+              role="switch"
+              aria-checked="false"
+              class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-slate-200 transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2"
+            >
+              <span
+                id="shuffleKnob"
+                class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out translate-x-0"
+              ></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Progress & Score Stats -->
+        <div class="pt-3 border-t border-slate-100 space-y-2">
+          <div
+            class="flex flex-wrap items-center justify-between gap-2 text-sm"
+          >
+            <div class="flex items-center gap-4">
+              <span class="font-medium text-slate-600">
+                Score:
+                <strong id="scoreCorrect" class="text-emerald-600">0</strong> /
+                <strong id="scoreAttempted" class="text-slate-900">0</strong>
+                attempted
+              </span>
+              <span class="text-slate-400">|</span>
+              <span class="text-slate-600">
+                Total Questions:
+                <strong id="scoreTotal" class="text-indigo-600">0</strong>
+              </span>
+            </div>
+            <span
+              id="progressPercent"
+              class="font-mono text-xs font-semibold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full"
+            >
+              0% Complete
+            </span>
+          </div>
+          <div class="w-full bg-slate-100 rounded-full h-2.5 overflow-hidden">
+            <div
+              id="progressBar"
+              class="bg-indigo-600 h-2.5 rounded-full transition-all duration-300"
+              style="width: 0%"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Questions Container -->
+      <section id="questionsContainer" class="space-y-5">
+        <!-- Question cards will be injected here -->
+      </section>
+
+      <!-- Empty State -->
+      <section
+        id="emptyState"
+        class="hidden bg-white rounded-2xl border border-slate-200 p-10 text-center space-y-3"
+      >
+        <div
+          class="w-12 h-12 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center mx-auto"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+            />
+          </svg>
+        </div>
+        <h3 class="text-base font-semibold text-slate-900">
+          No questions available
+        </h3>
+        <p class="text-sm text-slate-500 max-w-md mx-auto">
+          Make sure questions.json is in the same folder as index.html, or load
+          the sample questions.
+        </p>
+        <button
+          id="emptyLoadSampleBtn"
+          class="inline-flex items-center px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium transition-colors cursor-pointer"
+        >
+          Load Sample Questions
+        </button>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 mt-12 py-4">
+      <div
+        class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500"
+      >
+        <span
+          >Data Science Exam Question Bank &bull; Loaded from
+          questions.json</span
+        >
+        <span
+          >Schema: id, slide, question, options[4], correctIndex,
+          explanation</span
+        >
+      </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div
+      id="toast"
+      class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 px-4 py-3 rounded-xl bg-slate-900 text-white text-sm font-medium shadow-lg transition-all"
+    >
+      <span id="toastMessage"></span>
+    </div>
+
+    <script>
+      // ==========================================
+      // 1. Sample Fallback Data
+      // ==========================================
+      const SAMPLE_QUESTIONS = [
+        {
+          id: 1,
+          slide: "Chapter 2 (Slide 14): Bias-Variance Tradeoff",
+          question:
+            "A regression model achieves very low error on the training set but significantly higher error on the validation set. Which phenomenon is most likely occurring, and how should you address it?",
+          options: [
+            "High bias (underfitting); increase model complexity or add polynomial features.",
+            "High variance (overfitting); apply regularization (e.g., Ridge/Lasso) or gather more training data.",
+            "High bias (overfitting); reduce the number of training epochs.",
+            "High variance (underfitting); decrease the regularization parameter lambda.",
+          ],
+          correctIndex: 1,
+          explanation:
+            "Low training error paired with high validation error is the classic signature of high variance (overfitting). Regularization (L1/L2), reducing model complexity, or adding more training data helps constrain the model and improve generalization.",
+        },
+        {
+          id: 2,
+          slide: "Chapter 4 (Slide 8): Precision vs. Recall",
+          question:
+            "In a medical screening test for a rare, life-threatening disease, missing a positive case (False Negative) is far more costly than flagging a healthy patient for a follow-up (False Positive). Which metric should you prioritize?",
+          options: [
+            "Precision = TP / (TP + FP)",
+            "Specificity = TN / (TN + FP)",
+            "Recall = TP / (TP + FN)",
+            "Accuracy = (TP + TN) / Total",
+          ],
+          correctIndex: 2,
+          explanation:
+            "Recall (Sensitivity) measures the proportion of actual positives correctly identified: TP / (TP + FN). Minimizing False Negatives directly maximizes Recall, which is critical when missing a positive case has severe consequences.",
+        },
+        {
+          id: 3,
+          slide: "Chapter 5 (Slide 21): Gradient Descent Optimization",
+          question:
+            "During gradient descent, you observe that the loss function oscillates wildly and diverges instead of converging to a minimum. What is the most likely cause?",
+          options: [
+            "The learning rate (alpha) is too large.",
+            "The learning rate (alpha) is too small.",
+            "The dataset has been normalized using Z-score standardization.",
+            "The loss function is convex.",
+          ],
+          correctIndex: 0,
+          explanation:
+            "If the learning rate α is too large, parameter updates overshoot the minimum of the loss surface, causing oscillations and potential divergence. Reducing α stabilizes convergence.",
+        },
+      ];
+
+      // ==========================================
+      // 2. Application State
+      // ==========================================
+      let questionBank = [];
+      let userAnswers = {};
+      let currentTopic = "ALL";
+      let isShuffled = false;
+
+      // ==========================================
+      // 3. DOM Elements
+      // ==========================================
+      const topicFilter = document.getElementById("topicFilter");
+      const shuffleToggle = document.getElementById("shuffleToggle");
+      const shuffleKnob = document.getElementById("shuffleKnob");
+      const progressPercentEl = document.getElementById("progressPercent");
+      const progressBarEl = document.getElementById("progressBar");
+      const emptyLoadSampleBtn = document.getElementById("emptyLoadSampleBtn");
+      const resetQuizBtn = document.getElementById("resetQuizBtn");
+
+      // ==========================================
+      // 4. Initialization & Data Loading
+      // ==========================================
+      async function init() {
+        try {
+          const response = await fetch("questions.json");
+          if (!response.ok) {
+            throw new Error("questions.json not found");
+          }
+          const data = await response.json();
+          if (Array.isArray(data) && data.length > 0) {
+            questionBank = data;
+          } else {
+            throw new Error("questions.json is empty or invalid");
+          }
+        } catch (e) {
+          questionBank = [...SAMPLE_QUESTIONS];
+          showToast("Using sample questions (questions.json not found).");
+        }
+
+        populateTopicFilter();
+        applyFilterAndRender();
+      }
+
+      // ==========================================
+      // 5. Filtering, Shuffling & Rendering
+      // ==========================================
+      function populateTopicFilter() {
+        const topics = [...new Set(questionBank.map((q) => q.slide))];
+        topicFilter.innerHTML = '<option value="ALL">All Topics</option>';
+        topics.forEach((topic) => {
+          const option = document.createElement("option");
+          option.value = topic;
+          option.textContent = topic;
+          topicFilter.appendChild(option);
+        });
+        topicFilter.value = currentTopic;
+      }
+
+      function applyFilterAndRender() {
+        let filtered =
+          currentTopic === "ALL"
+            ? [...questionBank]
+            : questionBank.filter((q) => q.slide === currentTopic);
+
+        if (isShuffled) {
+          for (let i = filtered.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [filtered[i], filtered[j]] = [filtered[j], filtered[i]];
+          }
+        }
+
+        renderQuestions(filtered);
+        updateScore(filtered);
+      }
+
+      function renderQuestions(questions) {
+        const container = document.getElementById("questionsContainer");
+        const emptyState = document.getElementById("emptyState");
+
+        if (!questions || questions.length === 0) {
+          container.innerHTML = "";
+          emptyState.classList.remove("hidden");
+          return;
+        }
+
+        emptyState.classList.add("hidden");
+        container.innerHTML = "";
+
+        const letters = ["A", "B", "C", "D"];
+
+        questions.forEach((q, idx) => {
+          const selectedIdx = userAnswers[q.id];
+          const isAnswered = selectedIdx !== undefined;
+          const isCorrect = selectedIdx === q.correctIndex;
+
+          const card = document.createElement("article");
+          card.className =
+            "bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4 transition-all";
+
+          const optionsHtml = q.options
+            .map((opt, optIdx) => {
+              let btnClass =
+                "w-full text-left px-4 py-3 rounded-xl border text-sm transition-all flex items-start gap-3 cursor-pointer ";
+              if (!isAnswered) {
+                btnClass +=
+                  "border-slate-200 hover:border-indigo-300 hover:bg-indigo-50/50 text-slate-700";
+              } else if (optIdx === q.correctIndex) {
+                btnClass +=
+                  "border-emerald-500 bg-emerald-50 text-emerald-900 font-medium";
+              } else if (optIdx === selectedIdx) {
+                btnClass += "border-rose-400 bg-rose-50 text-rose-900";
+              } else {
+                btnClass +=
+                  "border-slate-200 bg-slate-50 text-slate-400 opacity-75";
+              }
+
+              return `
+            <button type="button" data-qid="${q.id}" data-opt="${optIdx}" class="${btnClass}" ${isAnswered ? "disabled" : ""}>
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg text-xs font-bold shrink-0 ${
+                !isAnswered
+                  ? "bg-slate-100 text-slate-600"
+                  : optIdx === q.correctIndex
+                    ? "bg-emerald-600 text-white"
+                    : optIdx === selectedIdx
+                      ? "bg-rose-500 text-white"
+                      : "bg-slate-200 text-slate-500"
+              }">${letters[optIdx]}</span>
+              <span class="flex-1">${escapeHtml(opt)}</span>
+            </button>
+          `;
+            })
+            .join("");
+
+          card.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-medium bg-indigo-50 text-indigo-700">
+              ${escapeHtml(q.slide)}
+            </span>
+            <span class="text-xs font-mono text-slate-400">#${idx + 1}</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-semibold text-slate-900 leading-snug">
+            ${escapeHtml(q.question)}
+          </h2>
+          <div class="space-y-2.5">
+            ${optionsHtml}
+          </div>
+          ${
+            isAnswered
+              ? `
+            <div class="mt-4 p-4 rounded-xl border ${isCorrect ? "bg-emerald-50/70 border-emerald-200 text-emerald-900" : "bg-amber-50/70 border-amber-200 text-amber-900"} text-sm space-y-1">
+              <div class="font-semibold flex items-center gap-1.5">
+                <span>${isCorrect ? "Correct!" : "Incorrect"}</span>
+                <span class="text-xs font-normal opacity-80">(Answer: ${letters[q.correctIndex]})</span>
+              </div>
+              <p class="leading-relaxed opacity-90">${escapeHtml(q.explanation)}</p>
+            </div>
+          `
+              : ""
+          }
+        `;
+
+          card.querySelectorAll("button[data-qid]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              const qId = Number(btn.getAttribute("data-qid"));
+              const optIdx = Number(btn.getAttribute("data-opt"));
+              if (userAnswers[qId] === undefined) {
+                userAnswers[qId] = optIdx;
+                applyFilterAndRender();
+              }
+            });
+          });
+
+          container.appendChild(card);
+        });
+      }
+
+      function updateScore(questions) {
+        const total = questions.length;
+        let attempted = 0;
+        let correct = 0;
+
+        questions.forEach((q) => {
+          if (userAnswers[q.id] !== undefined) {
+            attempted++;
+            if (userAnswers[q.id] === q.correctIndex) {
+              correct++;
+            }
+          }
+        });
+
+        document.getElementById("scoreCorrect").textContent = correct;
+        document.getElementById("scoreAttempted").textContent = attempted;
+        document.getElementById("scoreTotal").textContent = total;
+
+        const pct = total > 0 ? Math.round((attempted / total) * 100) : 0;
+        progressPercentEl.textContent = `${pct}% Complete`;
+        progressBarEl.style.width = `${pct}%`;
+      }
+
+      // ==========================================
+      // 6. Event Listeners & Helpers
+      // ==========================================
+      topicFilter.addEventListener("change", (e) => {
+        currentTopic = e.target.value;
+        applyFilterAndRender();
+      });
+
+      shuffleToggle.addEventListener("click", () => {
+        isShuffled = !isShuffled;
+        shuffleToggle.setAttribute("aria-checked", isShuffled);
+        if (isShuffled) {
+          shuffleToggle.classList.remove("bg-slate-200");
+          shuffleToggle.classList.add("bg-indigo-600");
+          shuffleKnob.classList.remove("translate-x-0");
+          shuffleKnob.classList.add("translate-x-5");
+        } else {
+          shuffleToggle.classList.add("bg-slate-200");
+          shuffleToggle.classList.remove("bg-indigo-600");
+          shuffleKnob.classList.add("translate-x-0");
+          shuffleKnob.classList.remove("translate-x-5");
+        }
+        applyFilterAndRender();
+      });
+
+      resetQuizBtn.addEventListener("click", () => {
+        userAnswers = {};
+        applyFilterAndRender();
+        showToast("Quiz answers reset.");
+      });
+
+      emptyLoadSampleBtn.addEventListener("click", () => {
+        questionBank = [...SAMPLE_QUESTIONS];
+        userAnswers = {};
+        populateTopicFilter();
+        applyFilterAndRender();
+        showToast("Loaded sample Data Science questions.");
+      });
+
+      function showToast(message) {
+        const toast = document.getElementById("toast");
+        const toastMsg = document.getElementById("toastMessage");
+        toastMsg.textContent = message;
+        toast.classList.remove("hidden");
+        toast.classList.add("flex");
+        setTimeout(() => {
+          toast.classList.add("hidden");
+          toast.classList.remove("flex");
+        }, 3000);
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#039;");
+      }
+
+      // Boot app
+      window.addEventListener("DOMContentLoaded", init);
+    </script>
+  </body>
+</html>

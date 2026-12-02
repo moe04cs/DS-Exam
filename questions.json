@@ -1,0 +1,842 @@
+[
+  {
+    "id": 1,
+    "slide": "Introduction (Slide 1): What is Data Science?",
+    "question": "Which three core processes define Data Science?",
+    "options": [
+      "Storage, visualization, and reporting",
+      "Collection, cleaning, and visualization",
+      "Collection, analysis, and decision-making",
+      "Analysis, modeling, and deployment"
+    ],
+    "correctIndex": 2,
+    "explanation": "As noted on the slide (1, 2, 3), Data Science is specifically concerned with the collection, analysis, and decision-making of data."
+  },
+  {
+    "id": 2,
+    "slide": "Introduction (Slide 1): What is Data Science?",
+    "question": "How does Data Science achieve its primary goal of predicting future events and solving problems?",
+    "options": [
+      "By storing large volumes of raw data",
+      "By identifying patterns through analysis",
+      "By replacing human judgment with automation",
+      "By visualizing historical reports"
+    ],
+    "correctIndex": 1,
+    "explanation": "The goal of Data Science is to identify patterns in data through analysis to predict future events and transform raw data into useful information for decision-making or problem-solving."
+  },
+  {
+    "id": 3,
+    "slide": "Introduction (Slide 1): What is Data Science?",
+    "question": "A business asks, \"Should we select Option A or Option B?\" Which Data Science benefit does this directly illustrate?",
+    "options": [
+      "Predictive analysis",
+      "Hidden information discovery",
+      "Better decisions",
+      "Data collection"
+    ],
+    "correctIndex": 2,
+    "explanation": "Choosing between alternatives (\"Should A or B be selected?\") is an example of better decisions, whereas predictive analysis answers \"what is going to occur next?\"."
+  },
+  {
+    "id": 4,
+    "slide": "Introduction (Slide 1): What is Data Science?",
+    "question": "In Data Science, what is the correct sequence of the three core processes?",
+    "options": [
+      "Analysis -> Collection -> Decision-making",
+      "Collection -> Decision-making -> Analysis",
+      "Collection -> Analysis -> Decision-making",
+      "Decision-making -> Collection -> Analysis"
+    ],
+    "correctIndex": 2,
+    "explanation": "As numbered on the slide (1, 2, 3), Data Science follows the sequence: collection (1), analysis (2), and decision-making (3)."
+  },
+  {
+    "id": 5,
+    "slide": "Introduction (Slide 1): What is Data Science?",
+    "question": "According to your notes, identifying patterns helps convert raw data into what?",
+    "options": [
+      "Visual dashboards",
+      "Useful information",
+      "Predictive models",
+      "Structured databases"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Arabic note states that identifying patterns helps convert data into useful information (معلومات مفيدة) that can be used for making decisions or solving problems."
+  },
+  {
+    "id": 6,
+    "slide": "Introduction (Slide 1): What is Data Science?",
+    "question": "Once pattern identification converts data into useful information, what are the two main uses mentioned in your notes?",
+    "options": [
+      "Data storage and data cleaning",
+      "Making decisions or solving problems",
+      "Writing code and building models",
+      "Reducing costs and increasing speed"
+    ],
+    "correctIndex": 1,
+    "explanation": "The note explicitly states that the resulting useful information is used for making decisions or solving problems (اتخاذ القرارات أو حل المشكلات)."
+  },
+  {
+    "id": 7,
+    "slide": "Introduction (Slide 1): What is Data Science?",
+    "question": "Which question best represents \"Predictive analysis\" for a business?",
+    "options": [
+      "Should A or B be selected?",
+      "What is going to occur next?",
+      "Why did sales drop last year?",
+      "Where is the hidden data stored?"
+    ],
+    "correctIndex": 1,
+    "explanation": "The slide defines predictive analysis as answering \"what is going to occur next?\", whereas \"Should A or B be selected?\" represents better decisions."
+  },
+  {
+    "id": 8,
+    "slide": "Introduction (Slide 1): What is Data Science?",
+    "question": "Besides better decisions and predictive analysis, what else can businesses achieve by employing Data Science?",
+    "options": [
+      "Eliminating all data errors",
+      "Automating data collection",
+      "Identifying hidden information",
+      "Replacing business analysts"
+    ],
+    "correctIndex": 2,
+    "explanation": "The third business benefit listed on the slide is finding patterns in the data or even identifying hidden information."
+  },
+  {
+    "id": 9,
+    "slide": "Introduction (Slide 2): Why Data Science is so important now?",
+    "question": "According to the slide, what does analyzing data wisely require, and what does it provide?",
+    "options": [
+      "Automated tools; raw statistics",
+      "Competent practitioners; actionable insights",
+      "Large storage; historical reports",
+      "Fast servers; predictive models"
+    ],
+    "correctIndex": 1,
+    "explanation": "Analyzing data wisely necessitates competent and well-trained practitioners, and doing so provides actionable insights."
+  },
+  {
+    "id": 10,
+    "slide": "Introduction (Slide 2): Why Data Science is so important now?",
+    "question": "Which group of industries is explicitly highlighted on the slide as using Data Science today?",
+    "options": [
+      "Retail, aviation, agriculture, and media",
+      "Banking, consultancy, healthcare, and manufacturing",
+      "Education, telecom, real estate, and logistics",
+      "Energy, hospitality, construction, and insurance"
+    ],
+    "correctIndex": 1,
+    "explanation": "The slide specifically highlights banking, consultancy, healthcare, and manufacturing as examples of the many industries using Data Science."
+  },
+  {
+    "id": 11,
+    "slide": "Introduction (Slide 3): Data is everywhere! (3V model for Data)",
+    "question": "In the 3V model for Data, what does \"Velocity\" refer to?",
+    "options": [
+      "The size and scope of the data",
+      "The speed at which data is accumulated",
+      "The accuracy and trustworthiness of data",
+      "The array of structured and unstructured types"
+    ],
+    "correctIndex": 1,
+    "explanation": "Velocity is defined as the speed at which data is accumulated."
+  },
+  {
+    "id": 12,
+    "slide": "Introduction (Slide 3): Data is everywhere! (3V model for Data)",
+    "question": "Which component of the 3V model describes the size and scope of the data?",
+    "options": [
+      "Velocity",
+      "Variety",
+      "Volume",
+      "Veracity"
+    ],
+    "correctIndex": 2,
+    "explanation": "Volume refers to the size and scope of the data."
+  },
+  {
+    "id": 13,
+    "slide": "Introduction (Slide 3): Data is everywhere! (3V model for Data)",
+    "question": "A dataset contains both structured tables and unstructured text/images. Which \"V\" in the 3V model does this represent?",
+    "options": [
+      "Volume",
+      "Velocity",
+      "Value",
+      "Variety"
+    ],
+    "correctIndex": 3,
+    "explanation": "Variety represents the massive array of data and types, specifically including both structured and unstructured data."
+  },
+  {
+    "id": 14,
+    "slide": "Introduction (Slide 3): Data is everywhere! (3V model for Data)",
+    "question": "Which three dimensions make up the 3V model for Data?",
+    "options": [
+      "Volume, Veracity, Value",
+      "Velocity, Volume, Variety",
+      "Velocity, Value, Visualization",
+      "Volume, Variety, Validity"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 3V model for Data consists of Velocity, Volume, and Variety."
+  },
+  {
+    "id": 15,
+    "slide": "Introduction (Slide 4): Artificial Intelligence",
+    "question": "Which five core areas are components of Artificial Intelligence?",
+    "options": [
+      "Vision, Speech Synthesis, Machine Learning, Robotics, Deep Learning",
+      "Vision, Voice Recognition, Natural Language Processing, Robotics, Neural Network",
+      "Computer Vision, Audio Processing, Text Mining, Automation, Neural Network",
+      "Image Recognition, Voice Recognition, Natural Language Processing, Automation, Deep Learning"
+    ],
+    "correctIndex": 1,
+    "explanation": "The five core areas of Artificial Intelligence are Vision, Voice Recognition, Natural Language Processing, Robotics, and Neural Network."
+  },
+  {
+    "id": 16,
+    "slide": "Introduction (Slide 4): Artificial Intelligence",
+    "question": "Which of the following is NOT one of the five core components of Artificial Intelligence?",
+    "options": [
+      "Vision",
+      "Voice Recognition",
+      "Reinforcement Learning",
+      "Robotics"
+    ],
+    "correctIndex": 2,
+    "explanation": "The five core components are Vision, Voice Recognition, Natural Language Processing, Robotics, and Neural Network; Reinforcement Learning is not included among them."
+  },
+  {
+    "id": 17,
+    "slide": "Introduction (Slide 5): Computer Vision",
+    "question": "Which branch of Artificial Intelligence extracts useful information from digital images, videos, and other visual inputs?",
+    "options": [
+      "Neural Network",
+      "Computer Vision",
+      "Natural Language Processing",
+      "Voice Recognition"
+    ],
+    "correctIndex": 1,
+    "explanation": "Computer Vision is the branch of AI that uses digital images, videos, and other visual inputs to extract useful information."
+  },
+  {
+    "id": 18,
+    "slide": "Introduction (Slide 5): Computer Vision",
+    "question": "Azure AI Video Indexer is an example of which Artificial Intelligence field?",
+    "options": [
+      "Robotics",
+      "Voice Recognition",
+      "Computer Vision",
+      "Natural Language Processing"
+    ],
+    "correctIndex": 2,
+    "explanation": "Azure AI Video Indexer processes video/visual inputs to extract information, making it an example of Computer Vision."
+  },
+  {
+    "id": 19,
+    "slide": "Introduction (Slide 6): Voice Recognition",
+    "question": "Which AI capability allows a machine or program to receive and interpret dictation or perform spoken commands?",
+    "options": [
+      "Natural Language Processing",
+      "Voice Recognition",
+      "Neural Network",
+      "Computer Vision"
+    ],
+    "correctIndex": 1,
+    "explanation": "Voice Recognition is the ability of a machine or program to receive and interpret dictation or understand and perform spoken commands."
+  },
+  {
+    "id": 20,
+    "slide": "Introduction (Slide 6): Voice Recognition",
+    "question": "Amazon's Alexa and Apple's Siri are examples of which AI technology?",
+    "options": [
+      "Natural Language Processing",
+      "Robotics",
+      "Voice Recognition",
+      "Neural Network"
+    ],
+    "correctIndex": 2,
+    "explanation": "Amazon's Alexa and Apple's Siri are examples of Voice Recognition systems that interpret and perform spoken commands."
+  },
+  {
+    "id": 21,
+    "slide": "Introduction (Slide 7): Natural Language Processing",
+    "question": "Which area of Artificial Intelligence focuses on helping computers understand how people write and speak?",
+    "options": [
+      "Voice Recognition",
+      "Computer Vision",
+      "Natural Language Processing",
+      "Neural Network"
+    ],
+    "correctIndex": 2,
+    "explanation": "Natural Language Processing (NLP) focuses on helping computers understand how people write and speak."
+  },
+  {
+    "id": 22,
+    "slide": "Introduction (Slide 7): Natural Language Processing",
+    "question": "Ticket classification and spell check are examples of which AI field?",
+    "options": [
+      "Voice Recognition",
+      "Natural Language Processing",
+      "Neural Network",
+      "Robotics"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ticket classification and spell check rely on understanding written text, which are examples of Natural Language Processing."
+  },
+  {
+    "id": 23,
+    "slide": "Introduction (Slide 8): Robotics",
+    "question": "What is the primary goal of Artificial Intelligence in Robotics?",
+    "options": [
+      "To interpret dictation and spoken commands",
+      "To provide an intelligent environment for more automation",
+      "To train machines to process data like the human brain",
+      "To extract useful information from visual inputs"
+    ],
+    "correctIndex": 1,
+    "explanation": "While Robotics builds intelligent robots to help people, AI in robotics seeks to provide an intelligent environment for more automation in the robotics industry."
+  },
+  {
+    "id": 24,
+    "slide": "Introduction (Slide 8): Robotics",
+    "question": "Cleaning robots and Sophia are examples of which AI field?",
+    "options": [
+      "Computer Vision",
+      "Neural Network",
+      "Robotics",
+      "Voice Recognition"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cleaning robots and Sophia are examples of Robotics."
+  },
+  {
+    "id": 25,
+    "slide": "Introduction (Slide 9): Neural Network",
+    "question": "Which AI technique, also called deep learning, trains machines to process data in a way inspired by the human brain?",
+    "options": [
+      "Natural Language Processing",
+      "Computer Vision",
+      "Robotics",
+      "Neural Network"
+    ],
+    "correctIndex": 3,
+    "explanation": "A Neural Network (also called deep learning) is an AI technique that trains machines to process data in a way inspired by the human brain."
+  },
+  {
+    "id": 26,
+    "slide": "Introduction (Slide 9): Neural Network",
+    "question": "Image captioning and facial recognition are examples of which AI technique?",
+    "options": [
+      "Voice Recognition",
+      "Natural Language Processing",
+      "Neural Network",
+      "Robotics"
+    ],
+    "correctIndex": 2,
+    "explanation": "Image captioning and facial recognition are examples of Neural Networks (deep learning)."
+  },
+  {
+    "id": 27,
+    "slide": "Introduction (Slide 10): Data Science Vs Artificial Intelligence",
+    "question": "Why does Data Science use Artificial Intelligence, and which specific part does it rely on?",
+    "options": [
+      "To automate hardware; Robotics",
+      "To handle massive data; Machine Learning",
+      "To process text; Natural Language Processing",
+      "To store big data; Neural Networks"
+    ],
+    "correctIndex": 1,
+    "explanation": "Data Science uses AI because there is too much data to handle manually, and it specifically uses the Machine Learning part of AI."
+  },
+  {
+    "id": 28,
+    "slide": "Introduction (Slide 10): Data Science Vs Artificial Intelligence",
+    "question": "Which statement accurately distinguishes \"Analysis\" from \"Analytics\" as Data Science outputs?",
+    "options": [
+      "Analysis predicts future events; Analytics explains past events",
+      "Analysis examines what already happened; Analytics predicts what may happen",
+      "Analysis uses unstructured data; Analytics uses structured data",
+      "Analysis relies on Machine Learning; Analytics relies on manual statistics"
+    ],
+    "correctIndex": 1,
+    "explanation": "Analysis focuses on the past or present (something that already happened), whereas Analytics focuses on the future (what may happen, or what is predicted)."
+  },
+  {
+    "id": 29,
+    "slide": "Introduction (Slide 10): Data Science Vs Artificial Intelligence",
+    "question": "A retail company reviews last month's sales data to understand why revenue dropped by 15%, then builds a model to forecast next quarter's sales. Which sequence of Data Science outputs is the company performing?",
+    "options": [
+      "Analytics, then Analysis",
+      "Analysis, then Analytics",
+      "Machine Learning, then Analysis",
+      "Predictive modeling, then Visualization"
+    ],
+    "correctIndex": 1,
+    "explanation": "Investigating why last month's revenue dropped is Analysis (explaining something that already happened in the past), while forecasting next quarter's sales is Analytics (predicting what may happen in the future)."
+  },
+  {
+    "id": 33,
+    "slide": "Introduction (Slide 13): Ethics, Bias, and Privacy in Data Science",
+    "question": "Where can most issues related to privacy, bias, and ethics in Data Science be traced back to?",
+    "options": [
+      "Model deployment",
+      "The origin of the data",
+      "Data visualization",
+      "Cloud computing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Many issues related to privacy, bias, and ethics trace back to the origin of the data—specifically how, where, why, and by whom it was collected, and its intended use."
+  },
+  {
+    "id": 34,
+    "slide": "Introduction (Slide 14): What do you need to be Data Scientist?",
+    "question": "Which statement best describes the relationship between Programming Skills and Data Skills for a Data Scientist?",
+    "options": [
+      "Programming skills must always be learned first",
+      "Data skills are more important than programming skills",
+      "Both are equally important, and either can be learned first",
+      "Programming skills are only needed for model deployment"
+    ],
+    "correctIndex": 2,
+    "explanation": "Programming skills (Python, R) and data skills (Databases, SQL, Hadoop/Spark) are at the same level of importance, so you can learn either one before the other."
+  },
+  {
+    "id": 35,
+    "slide": "Introduction (Slide 15): Data Science Skills & Tools",
+    "question": "Which pair of Python libraries is primarily used for Data Pre-processing?",
+    "options": [
+      "Matplotlib and Seaborn",
+      "NumPy and Pandas",
+      "Hadoop and Spark",
+      "FNN and CNN"
+    ],
+    "correctIndex": 1,
+    "explanation": "NumPy and Pandas are used for data pre-processing, whereas Matplotlib is used for data visualization."
+  },
+  {
+    "id": 36,
+    "slide": "Introduction (Slide 15): Data Science Skills & Tools",
+    "question": "When should a Data Scientist choose Deep Learning (DL) over standard Machine Learning (ML)?",
+    "options": [
+      "Whenever the dataset is stored in SQL",
+      "Only when ML cannot produce the best result",
+      "Before attempting any data pre-processing",
+      "For every supervised learning problem"
+    ],
+    "correctIndex": 1,
+    "explanation": "If Machine Learning is a good choice and produces the best result, you do not need Deep Learning; DL is used when ML is unable to output the best result."
+  },
+  {
+    "id": 37,
+    "slide": "Introduction (Slide 16): Cloud Computing & Model Deployment",
+    "question": "When does a Data Scientist specifically need Cloud Computing platforms (such as AWS, Azure, IBM, or Google)?",
+    "options": [
+      "When creating basic data visualizations",
+      "When data is massive or a local PC cannot handle it",
+      "When writing SQL queries for small tables",
+      "When learning Python or R syntax"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cloud computing is needed when the data is massive or your laptop/PC cannot handle the workload."
+  },
+  {
+    "id": 38,
+    "slide": "Introduction (Slide 16): Cloud Computing & Model Deployment",
+    "question": "What is the purpose of Model Deployment (e.g., via Web API or Lite)?",
+    "options": [
+      "To clean unruly datasets before analysis",
+      "To integrate model results into a real system like a website or app",
+      "To train neural networks faster on local hardware",
+      "To collect raw data from users"
+    ],
+    "correctIndex": 1,
+    "explanation": "Model deployment allows results to be used in a real system—such as a website or application—acting as a bridge between a data scientist and a web developer."
+  },{
+    "id": 39,
+    "slide": "Introduction (Slide 17): Typical Data Science Process",
+    "question": "Which activity best describes Data Gathering in the Data Science process?",
+    "options": [
+      "Cleaning and converting raw data",
+      "Collecting and evaluating data from multiple sources",
+      "Extracting knowledge using NLP",
+      "Representing data using charts and plots"
+    ],
+    "correctIndex": 1,
+    "explanation": "Data Gathering is the process of collecting, evaluating, and analysing data from multiple sources (such as social media monitoring, web tracking, surveys, and feedback) to find insights."
+  },
+  {
+    "id": 40,
+    "slide": "Introduction (Slide 17): Typical Data Science Process",
+    "question": "Which step is considered the most important in the data mining process, and what is its primary purpose?",
+    "options": [
+      "Data Gathering; to monitor social media",
+      "Data Analysis; to make correct choices",
+      "Data Preprocessing; to enhance data quality",
+      "Data Visualization; to explain complex relationships"
+    ],
+    "correctIndex": 2,
+    "explanation": "Data Preprocessing is the most important step in the data mining process, aimed at enhancing data quality and making it more suited for the specific data mining activity."
+  },
+  {
+    "id": 41,
+    "slide": "Introduction (Slide 17): Typical Data Science Process",
+    "question": "Which three actions are performed during Data Preprocessing to prepare data for analysis?",
+    "options": [
+      "Collecting, evaluating, and visualizing",
+      "Cleaning, converting, and combining",
+      "Predicting, automating, and deploying",
+      "Plotting, animating, and summarizing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Data Preprocessing refers to the process of cleaning, converting, and combining data in order to prepare it for analysis."
+  },
+  {
+    "id": 42,
+    "slide": "Introduction (Slide 18): Typical Data Science Process",
+    "question": "Which combination of techniques does Predictive Analytics employ to identify patterns that predict future behavior?",
+    "options": [
+      "Web tracking, surveys, and feedback",
+      "Charts, plots, and infographics",
+      "Data analysis, ML, AI, and statistical models",
+      "Cleaning, converting, and combining"
+    ],
+    "correctIndex": 2,
+    "explanation": "Predictive Analytics employs data analysis, machine learning, artificial intelligence, and statistical models to identify patterns that may predict future behaviour."
+  },
+  {
+    "id": 43,
+    "slide": "Introduction (Slide 18): Typical Data Science Process",
+    "question": "Which set of techniques is used to accomplish Knowledge Extraction from data?",
+    "options": [
+      "ML, NLP, and data mining",
+      "Infographics, animations, and plots",
+      "Surveys, feedback, and web tracking",
+      "SQL, Hadoop, and Spark"
+    ],
+    "correctIndex": 0,
+    "explanation": "Knowledge Extraction may be accomplished using a variety of techniques, such as machine learning, natural language processing, and data mining."
+  },
+  {
+    "id": 44,
+    "slide": "Introduction (Slide 18): Typical Data Science Process",
+    "question": "What is the primary goal of Data Visualization?",
+    "options": [
+      "To automate complex business processes",
+      "To enhance raw data quality before mining",
+      "To explain complicated data relationships simply",
+      "To collect consumer and market information"
+    ],
+    "correctIndex": 2,
+    "explanation": "Data Visualization uses standard images (charts, plots, infographics, animations) to explain complicated data relationships and data-driven insights in an easy-to-understand manner."
+  },
+  {
+    "id": 45,
+    "slide": "Introduction (Slide 18): Typical Data Science Process",
+    "question": "How does the Business Application of Data Science help automate complex processes?",
+    "options": [
+      "By using surveys and social media monitoring",
+      "By using technologies like AI and ML",
+      "By using infographics and animations",
+      "By using data cleaning and conversion"
+    ],
+    "correctIndex": 1,
+    "explanation": "By using technologies like artificial intelligence and machine learning, the application of data science in business helps in the automation of several complex processes."
+  },{
+    "id": 46,
+    "slide": "Introduction (Slide 19): Machine Learning",
+    "question": "What does Machine Learning use to allow computers to learn and make decisions without being explicitly programmed?",
+    "options": [
+      "Hardcoded rules",
+      "Statistical methods",
+      "Manual human intervention",
+      "Unstructured databases"
+    ],
+    "correctIndex": 1,
+    "explanation": "Machine learning is an artificial intelligence application that uses statistical methods to allow computers to learn and make decisions without being explicitly programmed."
+  },
+  {
+    "id": 47,
+    "slide": "Introduction (Slide 19): Machine Learning",
+    "question": "Based on the core idea of Machine Learning, how do computers learn from data, recognize patterns, and make decisions?",
+    "options": [
+      "With little help from humans",
+      "Through constant explicit programming",
+      "With complete human control",
+      "Without any data input"
+    ],
+    "correctIndex": 0,
+    "explanation": "Machine learning is based on the idea that computers can learn from data, recognize patterns, and make decisions with little help from humans."
+  },
+  {
+    "id": 48,
+    "slide": "Introduction (Slide 19): Machine Learning",
+    "question": "Which of the following is NOT a scenario where Machine Learning is typically used?",
+    "options": [
+      "Human expertise does not exist",
+      "Humans are unable to explain their expertise",
+      "The solution remains completely static over time",
+      "The solution needs to be adapted to a particular case"
+    ],
+    "correctIndex": 2,
+    "explanation": "Machine learning is used when human expertise does not exist, humans cannot explain their expertise, the solution changes in time, or the solution needs to be adapted to a particular case."
+  },
+  {
+    "id": 49,
+    "slide": "Introduction (Slide 19): Machine Learning [Applied]",
+    "question": "A specialist can accurately diagnose a condition by looking at a scan, but cannot write down exact step-by-step rules for how they do it. Which reason for using Machine Learning does this illustrate?",
+    "options": [
+      "Solution changes in time",
+      "Human expertise does not exist",
+      "Solution needs to be adapted to a particular case",
+      "Humans are unable to explain their expertise"
+    ],
+    "correctIndex": 3,
+    "explanation": "When experts can perform a task but cannot articulate the exact rules behind their decisions, it falls under \"humans are unable to explain their expertise\"."
+  },{
+    "id": 50,
+    "slide": "Introduction (Slide 20): Types of Machine Learning",
+    "question": "What are the two primary categories of Machine Learning?",
+    "options": [
+      "Classification and Regression",
+      "Supervised Learning and Unsupervised Learning",
+      "Deep Learning and Neural Networks",
+      "Training Data and Testing Data"
+    ],
+    "correctIndex": 1,
+    "explanation": "Machine Learning is divided into two main types: Supervised Learning and Unsupervised Learning."
+  },
+  {
+    "id": 51,
+    "slide": "Introduction (Slide 21): Supervised Learning",
+    "question": "What type of training data does Supervised Learning require to predict outputs?",
+    "options": [
+      "Unlabelled raw data",
+      "Well-labelled training data",
+      "Unstructured text data",
+      "Randomly clustered data"
+    ],
+    "correctIndex": 1,
+    "explanation": "Supervised learning is a type of machine learning in which machines learn with well-labelled training data (input data already marked with the appropriate output)."
+  },
+  {
+    "id": 52,
+    "slide": "Introduction (Slide 21): Supervised Learning",
+    "question": "Which two techniques fall under Supervised Learning?",
+    "options": [
+      "Clustering and Association",
+      "Classification and Regression",
+      "Gathering and Preprocessing",
+      "Vision and Robotics"
+    ],
+    "correctIndex": 1,
+    "explanation": "The two types of supervised learning are Classification and Regression."
+  },
+  {
+    "id": 53,
+    "slide": "Introduction (Slide 22): Classification",
+    "question": "When is Classification used in Supervised Learning?",
+    "options": [
+      "When the output variable is a continuous number",
+      "When the output variable is categorical with two or more classes",
+      "When the input data has no labels",
+      "When measuring the link between two continuous variables"
+    ],
+    "correctIndex": 1,
+    "explanation": "Classification is used when the output variable is categorical, with two or more classes (such as yes/no, male/female, or true/false)."
+  },
+  {
+    "id": 54,
+    "slide": "Introduction (Slide 23): Regression",
+    "question": "When is Regression used in Supervised Learning?",
+    "options": [
+      "When the output variable is a real or continuous value",
+      "When the output variable is a binary category",
+      "When the training data is unlabelled",
+      "When grouping data into distinct classes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Regression is used when the output variable is a real or continuous value, showing a link where a change in one variable relates to a change in another."
+  },
+  {
+    "id": 55,
+    "slide": "Introduction (Slide 23): Regression [Applied]",
+    "question": "A company builds a model to predict an employee's exact salary based on their years of job experience. Which Supervised Learning technique should they use?",
+    "options": [
+      "Classification",
+      "Clustering",
+      "Regression",
+      "Unsupervised Learning"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because salary is a real, continuous value rather than a discrete category, predicting it based on job experience is a Regression problem."
+  },
+  {
+    "id": 56,
+    "slide": "Introduction (Slide 24): Unsupervised Learning",
+    "question": "How does a machine learn in Unsupervised Learning?",
+    "options": [
+      "From well-labelled training data",
+      "For itself from unlabelled data",
+      "Through explicit step-by-step rules",
+      "By predicting continuous target values"
+    ],
+    "correctIndex": 1,
+    "explanation": "In Unsupervised Learning, the machine learns for itself from unlabelled data by discovering patterns and responding to them."
+  },
+  {
+    "id": 57,
+    "slide": "Introduction (Slide 24): Unsupervised Learning",
+    "question": "Which type of Unsupervised Learning is highlighted as the most popular?",
+    "options": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Deep Learning"
+    ],
+    "correctIndex": 2,
+    "explanation": "While there are different types of Unsupervised Learning, the most popular one is known as Clustering."
+  },
+  {
+    "id": 58,
+    "slide": "Introduction (Slide 24): Unsupervised Learning [Applied]",
+    "question": "A retail company has a dataset of customer demographics (income, age, education) with no predefined categories and wants to group similar customers together. Which approach should they use?",
+    "options": [
+      "Supervised Classification",
+      "Supervised Regression",
+      "Unsupervised Clustering",
+      "Explicit Rule-Based Programming"
+    ],
+    "correctIndex": 2,
+    "explanation": "Grouping unlabelled data (such as customers by income, age, and education) into similar segments without predefined labels is an Unsupervised Learning task, specifically Clustering."
+  },
+  {
+    "id": 59,
+    "slide": "Introduction (Slide 25): Data Scientist Vs Machine Learning Engineers",
+    "question": "Which statement accurately describes the relationship between a Data Scientist and a Machine Learning Engineer?",
+    "options": [
+      "A Machine Learning Engineer must be a Data Scientist, but not vice versa",
+      "A Data Scientist should be a Machine Learning Engineer, but not necessarily vice versa",
+      "Both roles require identical statistical and domain knowledge",
+      "Data Scientists work under the vision of Machine Learning Engineers"
+    ],
+    "correctIndex": 1,
+    "explanation": "A Data Scientist should be a Machine Learning Engineer, whereas a Machine Learning Engineer may or may not be a Data Scientist."
+  },
+  {
+    "id": 60,
+    "slide": "Introduction (Slide 25): Data Scientist Vs Machine Learning Engineers",
+    "question": "Why do Machine Learning Engineers typically work under the vision of Data Scientists?",
+    "options": [
+      "Data Scientists have more extensive domain knowledge and statistical understanding",
+      "Machine Learning Engineers lack programming skills",
+      "Data Scientists handle all cloud computing and deployment tasks",
+      "Machine Learning Engineers only work with unlabelled data"
+    ],
+    "correctIndex": 0,
+    "explanation": "Data Scientists are expected to have more extensive domain knowledge in their field and deeper statistical understanding than Machine Learning Engineers."
+  },{
+    "id": 61,
+    "slide": "Chapter 2 (Slide 1): Data",
+    "question": "What does \"data\" refer to before it is interpreted, organized, or processed?",
+    "options": [
+      "Actionable insights",
+      "Raw facts, figures, or symbols",
+      "Structured knowledge",
+      "Predictive models"
+    ],
+    "correctIndex": 1,
+    "explanation": "Data refers to raw facts, figures, or symbols that may not have meaning until they are interpreted, organized, or processed to create information."
+  },
+  {
+    "id": 62,
+    "slide": "Chapter 2 (Slide 1): Data",
+    "question": "What is the primary aim of Data Science regarding data?",
+    "options": [
+      "To delete unlabelled records",
+      "To organize data for easy understanding and use",
+      "To replace human domain experts",
+      "To convert all text into images"
+    ],
+    "correctIndex": 1,
+    "explanation": "Data science aims to organize data such that it is easy to understand and use, connecting randomly distributed information into small units."
+  },
+  {
+    "id": 63,
+    "slide": "Chapter 2 (Slide 1): Data",
+    "question": "Which statement best reflects the principle that \"not all data is equal\"?",
+    "options": [
+      "Social media data equals point-of-sale data",
+      "Only numerical data can be analyzed",
+      "Data varies depending on its source system",
+      "Unstructured data has no value"
+    ],
+    "correctIndex": 2,
+    "explanation": "Data collected by social media apps is not the same as data generated by point-of-sale or supply chain systems."
+  },{
+    "id": 64,
+    "slide": "Chapter 2 (Slide 2): Numerical Data",
+    "question": "What are the two forms of numerical data?",
+    "options": [
+      "Structured and Unstructured",
+      "Discrete and Continuous",
+      "Supervised and Unsupervised",
+      "Categorical and Binary"
+    ],
+    "correctIndex": 1,
+    "explanation": "Numerical data is divided into two forms: Discrete Data and Continuous Data."
+  },
+  {
+    "id": 65,
+    "slide": "Chapter 2 (Slide 3): Discrete Data",
+    "question": "Which statement best describes Discrete Data?",
+    "options": [
+      "Any value within a continuous range",
+      "Fixed, definite whole numbers or integers",
+      "Unlabelled data without categories",
+      "Measurements that always include decimals"
+    ],
+    "correctIndex": 1,
+    "explanation": "Discrete data is a type of numerical data that has definite or specified values—a fixed collection of whole numbers or integers."
+  },
+  {
+    "id": 66,
+    "slide": "Chapter 2 (Slide 3): Discrete Data",
+    "question": "Which set of charts is commonly used to visualize Discrete Data?",
+    "options": [
+      "Scatter plots and heatmaps only",
+      "Bar graphs, line charts, histograms, and pie charts",
+      "3D surface plots and dendrograms",
+      "Box plots and violin plots only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Discrete data is easily visualized using simple statistical methods such as bar graphs, line charts, histograms, and pie charts."
+  },
+  {
+    "id": 67,
+    "slide": "Chapter 2 (Slide 5): Continuous Data",
+    "question": "How is Continuous Data defined?",
+    "options": [
+      "Data that only uses whole integers",
+      "Data that occurs within a range of values",
+      "Data that cannot be measured",
+      "Data that represents fixed categories"
+    ],
+    "correctIndex": 1,
+    "explanation": "Continuous data is data that occurs within a certain range of values (or between two fixed values)."
+  },
+  {
+    "id": 68,
+    "slide": "Chapter 2 (Slide 3-5): Discrete vs. Continuous Data [Applied]",
+    "question": "Which of the following is an example of Continuous Data rather than Discrete Data?",
+    "options": [
+      "Number of apartments in a building",
+      "Number of blue cars sold",
+      "Number of movie tickets purchased",
+      "Temperature changes in a desert"
+    ],
+    "correctIndex": 3,
+    "explanation": "Temperature changes can take any value within a range (continuous), whereas apartments, cars sold, and movie tickets are fixed whole numbers (discrete)."
+  },
+]
