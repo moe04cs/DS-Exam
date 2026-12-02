@@ -838,5 +838,1481 @@
     ],
     "correctIndex": 3,
     "explanation": "Temperature changes can take any value within a range (continuous), whereas apartments, cars sold, and movie tickets are fixed whole numbers (discrete)."
+  },{
+    "id": 69,
+    "slide": "Chapter 2 (Slide 6): Categorical Data",
+    "question": "What are the two forms of Categorical Data?",
+    "options": [
+      "Discrete and Continuous",
+      "Nominal and Ordinal",
+      "Structured and Unstructured",
+      "Supervised and Unsupervised"
+    ],
+    "correctIndex": 1,
+    "explanation": "Categorical data is divided into two forms: Nominal Data and Ordinal Data."
   },
+  {
+    "id": 70,
+    "slide": "Chapter 2 (Slide 7): Nominal Data",
+    "question": "When numbers are used in Nominal Data, what do they represent?",
+    "options": [
+      "Continuous measurable values",
+      "Ranked positions",
+      "Just labels, not real values",
+      "Fixed integer counts"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nominal data deals with categories that lack ranking capabilities, and any numbers used are just labels rather than real values."
+  },
+  {
+    "id": 71,
+    "slide": "Chapter 2 (Slide 8): Ordinal Data",
+    "question": "Which statement accurately describes Ordinal Data?",
+    "options": [
+      "It has no natural order",
+      "It can be ordered, but exact differences are unknown",
+      "It has continuous measurable differences",
+      "It only consists of binary categories"
+    ],
+    "correctIndex": 1,
+    "explanation": "Order is essential in ordinal data, but it does not have continuous measurable values and we do not know the exact difference between values."
+  },
+  {
+    "id": 72,
+    "slide": "Chapter 2 (Slide 8): Ordinal Data [Applied]",
+    "question": "A customer feedback form asks users to rate their experience from \"1 - Strongly Disagree\" to \"5 - Strongly Agree.\" Which type of data does this represent?",
+    "options": [
+      "Nominal Data",
+      "Ordinal Data",
+      "Continuous Data",
+      "Discrete Data"
+    ],
+    "correctIndex": 1,
+    "explanation": "A rating scale from Strongly Disagree to Strongly Agree has a clear natural order/ranking without measurable differences between points, making it Ordinal Data."
+  },
+  {
+    "id": 73,
+    "slide": "Chapter 2 (Slide 7-8): Nominal vs. Ordinal Data [Applied]",
+    "question": "Which of the following is an example of Nominal Data rather than Ordinal Data?",
+    "options": [
+      "Clothing sizes (small, medium, large)",
+      "Education level (elementary, middle, high school)",
+      "Type of houses (villa, flat)",
+      "Spice levels (hot, hotter, hottest)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Types of houses (like villa or flat) have no natural order or ranking, making them Nominal Data, whereas clothing sizes, education levels, and spice levels are ordered (Ordinal)."
+  },{
+    "id": 74,
+    "slide": "Chapter 2 (Slide 9): Image Data",
+    "question": "What two components make up Image Data so computers can understand and recognize images?",
+    "options": [
+      "Pixels and labels",
+      "Text and numbers",
+      "Vectors and matrices",
+      "Audio and frames"
+    ],
+    "correctIndex": 0,
+    "explanation": "Image data consists of pixel values plus labels (annotations), which together help computers understand and recognize images."
+  },
+  {
+    "id": 75,
+    "slide": "Chapter 2 (Slide 9): Image Data",
+    "question": "Which of the following is an example of labeling (annotating) image data?",
+    "options": [
+      "Increasing pixel resolution",
+      "Drawing boxes around objects",
+      "Compressing the file size",
+      "Converting to grayscale"
+    ],
+    "correctIndex": 1,
+    "explanation": "Image annotation includes drawing boxes around objects, recognizing faces, or dividing an image into parts (such as separating sky from ground)."
+  },
+  {
+    "id": 76,
+    "slide": "Chapter 2 (Slide 9): Image Data [Applied]",
+    "question": "A system is trained to decide whether an uploaded photo is of a cat or a dog. Which Image Data task does this represent?",
+    "options": [
+      "Object recognition",
+      "Image segmentation",
+      "Classification",
+      "Face recognition"
+    ],
+    "correctIndex": 2,
+    "explanation": "Deciding if an image belongs to a specific category (such as a cat or a dog) is a classification task, whereas detecting a car or person within an image is object recognition."
+  },{
+    "id": 77,
+    "slide": "Chapter 2 (Slide 9): Image Data",
+    "question": "Which of the following is a common source of Image Data?",
+    "options": [
+      "Digital cameras, scanners, and satellite images",
+      "SQL databases and spreadsheets",
+      "Audio microphones and sensors",
+      "Survey forms and text logs"
+    ],
+    "correctIndex": 0,
+    "explanation": "Image data can come from different sources such as digital cameras, scanners, or satellite images."
+  },
+  {
+    "id": 78,
+    "slide": "Chapter 2 (Slide 9): Image Data [Applied]",
+    "question": "A self-driving car's software is designed to detect pedestrians and other vehicles on the road. Which Image Data task is it performing?",
+    "options": [
+      "Image segmentation",
+      "Object recognition",
+      "Image classification",
+      "Data compression"
+    ],
+    "correctIndex": 1,
+    "explanation": "Detecting specific items like a car or a person within an image is an example of object recognition."
+  },
+  {
+    "id": 79,
+    "slide": "Chapter 2 (Slide 9): Image Data",
+    "question": "Dividing an image into parts—such as separating the sky from the ground—is an example of what process?",
+    "options": [
+      "Image labeling (annotation)",
+      "Image classification",
+      "Model deployment",
+      "Data gathering"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dividing an image into parts (like separating sky from ground), drawing boxes around objects, and recognizing faces are all forms of image labeling/annotation."
+  },{
+    "id": 80,
+    "slide": "Chapter 2 (Slide 10): Text Data",
+    "question": "What does Sentiment Analysis help achieve when working with Text Data?",
+    "options": [
+      "Summarize long documents",
+      "Understand deeper emotions",
+      "Extract pixel values",
+      "Count whole integers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sentiment analysis helps you understand the text's deeper emotions, categorizing it using emotions such as negative, positive, neutral, or sad."
+  },
+  {
+    "id": 81,
+    "slide": "Chapter 2 (Slide 10): Text Data",
+    "question": "Which of the following is an example of unstructured Text Data?",
+    "options": [
+      "Satellite images",
+      "Customer reviews and emails",
+      "Temperature readings",
+      "SQL integer tables"
+    ],
+    "correctIndex": 1,
+    "explanation": "Speech transcripts, emails, articles, social media postings, and customer reviews are all examples of unstructured text data."
+  },
+  {
+    "id": 82,
+    "slide": "Chapter 2 (Slide 10): Text Data [Applied]",
+    "question": "An e-commerce company automatically labels incoming product reviews as \"positive,\" \"negative,\" or \"neutral.\" Which Text Data application is this?",
+    "options": [
+      "Text summarization",
+      "Entity extraction",
+      "Sentiment analysis",
+      "Keyword generation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Categorizing text data (like customer reviews) by emotions such as positive, negative, or neutral is a Sentiment Analysis task."
+  },
+  {
+    "id": 83,
+    "slide": "Chapter 2 (Slide 10): Text Data",
+    "question": "Beyond sentiment analysis and categorization, which task can be performed using Text Data?",
+    "options": [
+      "Summarizing long documents",
+      "Drawing bounding boxes",
+      "Predicting continuous salaries",
+      "Clustering unlabelled pixels"
+    ],
+    "correctIndex": 0,
+    "explanation": "Text data can also be used to summarize long text documents, produce content based on keywords, find subjects, and extract relevant entities or connections."
+  },{
+    "id": 84,
+    "slide": "Chapter 2 (Slide 11): Time Series Data",
+    "question": "What characterizes Time Series Data?",
+    "options": [
+      "Unordered categorical labels",
+      "Data points collected over time in order of occurrence",
+      "Static images with pixel annotations",
+      "Fixed whole numbers without intervals"
+    ],
+    "correctIndex": 1,
+    "explanation": "Time series data is a collection of data points collected over time, generally in order of occurrence, often at regular intervals such as hourly, daily, weekly, or monthly."
+  },
+  {
+    "id": 85,
+    "slide": "Chapter 2 (Slide 11): Time Series Data",
+    "question": "Which two tasks are primary uses of Time Series Data?",
+    "options": [
+      "Sentiment analysis and summarization",
+      "Forecasting and anomaly identification",
+      "Object recognition and segmentation",
+      "Nominal ranking and clustering"
+    ],
+    "correctIndex": 1,
+    "explanation": "Time series data consists of a series of values through time and is used in forecasting (e.g., stock market values) and anomaly identification."
+  },
+  {
+    "id": 86,
+    "slide": "Chapter 2 (Slide 11): Time Series Data [Applied]",
+    "question": "A meteorologist records daily temperatures at noon for an entire year to find trends in weather patterns. Which type of data is this?",
+    "options": [
+      "Nominal data",
+      "Image data",
+      "Time series data",
+      "Unstructured text data"
+    ],
+    "correctIndex": 2,
+    "explanation": "Recording values at regular intervals (daily) to find trends in weather patterns is a classic example of Time Series Data."
+  },{
+    "id": 87,
+    "slide": "Chapter 2 (Slide 12): Audio Data",
+    "question": "What does Audio Data consist of?",
+    "options": [
+      "Pixel values and bounding boxes",
+      "Conversations, speeches, music, and sound effects",
+      "Unstructured text and emails",
+      "Sequential time-stamped numbers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Audio data consists of conversations, speeches, music, spoken words, and other sound effects or recordings."
+  },
+  {
+    "id": 88,
+    "slide": "Chapter 2 (Slide 12): Audio Data [Applied]",
+    "question": "A developer collects recordings of spoken words and background noises to train a voice assistant. What type of data is being used to generate this dataset?",
+    "options": [
+      "Text data",
+      "Time series data",
+      "Audio data",
+      "Categorical data"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spoken words and sound recordings are forms of audio data used to generate datasets from which machine learning models can learn."
+  },{
+    "id": 89,
+    "slide": "Chapter 2 (Slide 13): Sensor Data",
+    "question": "Which of the following are common sources of Sensor Data?",
+    "options": [
+      "Spreadsheets and SQL databases",
+      "Mobile devices, robots, cameras, and IoT devices",
+      "Customer reviews and social media posts",
+      "Audio transcripts and music recordings"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sensor data comes from a variety of sources, including mobile devices, sensors on robots, cameras, and other Internet of Things (IoT) devices."
+  },
+  {
+    "id": 90,
+    "slide": "Chapter 2 (Slide 13): Sensor Data",
+    "question": "Besides detecting physical elements, how is Sensor Data commonly utilized?",
+    "options": [
+      "To understand and optimize user behaviour",
+      "To summarize long text documents",
+      "To classify nominal categories",
+      "To label image pixels"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sensor data can be utilized to better understand and optimize user behaviour, in addition to detecting almost any physical element."
+  },
+  {
+    "id": 91,
+    "slide": "Chapter 2 (Slide 13): Sensor Data [Applied]",
+    "question": "A smart thermostat uses built-in physical detectors to monitor room temperature and movement. Which type of data is it collecting?",
+    "options": [
+      "Categorical data",
+      "Text data",
+      "Sensor data",
+      "Audio data"
+    ],
+    "correctIndex": 2,
+    "explanation": "Data collected from motion sensors, temperature sensors, and other physical sensors on IoT devices is classified as Sensor Data."
+  },{
+    "id": 92,
+    "slide": "Chapter 2 (Slide 14): Structured Data",
+    "question": "Where is Structured Data commonly found?",
+    "options": [
+      "Audio recordings and transcripts",
+      "Databases and spreadsheets",
+      "Raw image pixel arrays",
+      "Unorganized social media posts"
+    ],
+    "correctIndex": 1,
+    "explanation": "Structured data is commonly found in databases and spreadsheets, where it is arranged and formatted so both people and machines can easily understand it."
+  },
+  {
+    "id": 93,
+    "slide": "Chapter 2 (Slide 14): Structured Data",
+    "question": "In a structured dataset, what does each record or row represent?",
+    "options": [
+      "A field in the schema",
+      "A special instance of that data",
+      "An unlabelled text string",
+      "A data type definition"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each data element is assigned a specific field or column in the schema, while each record or row represents a special instance of that data."
+  },
+  {
+    "id": 94,
+    "slide": "Chapter 2 (Slide 14): Structured Data",
+    "question": "What is true about any number, category, or text found in Structured Data?",
+    "options": [
+      "It is always continuous",
+      "It is unlabeled",
+      "It is labeled so its meaning is known",
+      "It must be converted to Boolean"
+    ],
+    "correctIndex": 2,
+    "explanation": "Whether the data is a number, category, or text, it is labeled in structured data—meaning we know what that value represents."
+  },
+  {
+    "id": 95,
+    "slide": "Chapter 2 (Slide 14): Structured Data [Applied]",
+    "question": "A company stores customer profiles in a table with columns for `age` (number), `is.employed` (Boolean), and `marital.stat` (categorical). Which type of data organization is this?",
+    "options": [
+      "Unstructured Data",
+      "Structured Data",
+      "Time Series Data",
+      "Sensor Data"
+    ],
+    "correctIndex": 1,
+    "explanation": "Structured data can include numbers, text, Boolean types, and categorical data, all organized into specific fields/columns within a schema."
+  },
+  {
+    "id": 96,
+    "slide": "Chapter 2 (Slide 14): Structured Data",
+    "question": "How is Structured Data typically categorized?",
+    "options": [
+      "Qualitative data",
+      "Quantitative data",
+      "Unlabelled data",
+      "Audio data"
+    ],
+    "correctIndex": 1,
+    "explanation": "Structured data is typically categorized as quantitative data that has been arranged and formatted in an easily understood manner for both people and machines."
+  },{
+    "id": 97,
+    "slide": "Chapter 2 (Slide 15): Unstructured Data",
+    "question": "How is Unstructured Data typically categorized?",
+    "options": [
+      "Quantitative data",
+      "Qualitative data",
+      "Discrete data",
+      "Relational data"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unstructured data is typically categorized as qualitative data, unlike structured data which is typically quantitative."
+  },
+  {
+    "id": 98,
+    "slide": "Chapter 2 (Slide 15): Unstructured Data",
+    "question": "Why is Unstructured Data challenging to store and manage in a traditional relational database?",
+    "options": [
+      "It only contains integers",
+      "It does not adhere to traditional data models",
+      "It is always a single data unit",
+      "It cannot be saved as files"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unstructured data comes in various formats that do not adhere to traditional data models, making it difficult to store and manage in relational databases."
+  },
+  {
+    "id": 99,
+    "slide": "Chapter 2 (Slide 15): Unstructured Data",
+    "question": "What is one of the most common types of Unstructured Data?",
+    "options": [
+      "SQL tables",
+      "Text",
+      "Boolean flags",
+      "Spreadsheets"
+    ],
+    "correctIndex": 1,
+    "explanation": "Text is one of the most common types of unstructured data, appearing in Word documents, emails, survey responses, and social media posts."
+  },
+  {
+    "id": 100,
+    "slide": "Chapter 2 (Slide 15): Unstructured Data [Applied]",
+    "question": "A company stores thousands of call center transcripts, video files, and social media posts. What makes these examples of Unstructured Data?",
+    "options": [
+      "They are arranged in fixed schema columns",
+      "They are data collections that are hard to standardize and classify",
+      "They consist only of continuous numbers",
+      "They are strictly binary values"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unstructured data is frequently made up of data collections (like documents with thousands of words or multimedia files) that are challenging to standardize and classify."
+  },{
+    "id": 101,
+    "slide": "Chapter 2 (Slide 16): Structured vs. Unstructured Data",
+    "question": "Where is Structured Data often kept compared to Unstructured Data?",
+    "options": [
+      "Data centres vs. data warehouses",
+      "Data warehouses vs. data centres",
+      "Relational tables vs. spreadsheets",
+      "Local drives vs. cloud servers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Structured data is often kept in data warehouses (a collection system), whereas unstructured data is typically saved in data centres (physical locations)."
+  },
+  {
+    "id": 102,
+    "slide": "Chapter 2 (Slide 16): Structured vs. Unstructured Data",
+    "question": "How do Structured and Unstructured Data differ in terms of labeling?",
+    "options": [
+      "Both are always labeled",
+      "Structured data is labeled, while unstructured data is not",
+      "Unstructured data is labeled, while structured data is not",
+      "Neither type uses labels"
+    ],
+    "correctIndex": 1,
+    "explanation": "A key difference is that structured data is labeled, whereas unstructured data is not labeled."
+  },
+  {
+    "id": 103,
+    "slide": "Chapter 2 (Slide 16): Structured vs. Unstructured Data",
+    "question": "Which statement accurately compares the processing of Structured and Unstructured Data?",
+    "options": [
+      "Structured data takes more effort to process",
+      "Unstructured data is simple to search and analyse",
+      "Structured data is simple to search and analyse, while unstructured data takes more effort",
+      "Both require the same effort to understand"
+    ],
+    "correctIndex": 2,
+    "explanation": "Structured data is simple to search and analyse, whereas unstructured data takes more effort to process and understand."
+  },
+  {
+    "id": 104,
+    "slide": "Chapter 2 (Slide 16): Structured vs. Unstructured Data [Applied]",
+    "question": "An analyst needs to pull data that is available in established formats for quick searching. Which type of data should they use?",
+    "options": [
+      "Unstructured data",
+      "Structured data",
+      "Raw audio data",
+      "Qualitative data"
+    ],
+    "correctIndex": 1,
+    "explanation": "Structured data is available in established formats and is simple to search and analyse, unlike unstructured data which comes in a variety of formats."
+  },{
+    "id": 105,
+    "slide": "Chapter 2 (Slide 17): Traditional Data and Big Data",
+    "question": "What type of architecture is used in a typical database system to store and manage Traditional Data?",
+    "options": [
+      "Distributed cloud architecture",
+      "Centralized database architecture",
+      "Decentralized mesh architecture",
+      "Unstructured file architecture"
+    ],
+    "correctIndex": 1,
+    "explanation": "Traditional data uses a centralized database architecture in a typical database system to store and manage data in an organized format or fields in a file."
+  },
+  {
+    "id": 106,
+    "slide": "Chapter 2 (Slide 17): Traditional Data and Big Data",
+    "question": "Why can't Big Data be managed using standard data-processing application software?",
+    "options": [
+      "It only contains unlabeled text",
+      "The data sets are too huge or complicated",
+      "It lacks any structured data",
+      "It is restricted to small organizations"
+    ],
+    "correctIndex": 1,
+    "explanation": "Big data deals with data sets that are too huge or complicated to manage in standard data-processing application software."
+  },
+  {
+    "id": 107,
+    "slide": "Chapter 2 (Slide 17): Traditional Data and Big Data [Applied]",
+    "question": "An organization needs to process massive amounts of both structured and unstructured data. Which data category are they dealing with?",
+    "options": [
+      "Traditional data",
+      "Big data",
+      "Nominal data",
+      "Time series data"
+    ],
+    "correctIndex": 1,
+    "explanation": "Big data is a more advanced form of traditional data that handles massive amounts of both structured and unstructured data."
+  },{
+    "id": 108,
+    "slide": "Chapter 2 (Slide 18): Data Collections",
+    "question": "What defines Open Data?",
+    "options": [
+      "Data restricted by copyright and patents",
+      "Data freely available in a public domain without restrictions",
+      "Data collected exclusively from social media APIs",
+      "Data generated only by IoT devices"
+    ],
+    "correctIndex": 1,
+    "explanation": "Open Data is freely available in a public domain and can be used by anyone as they wish, without restrictions from copyright, patents, or other mechanisms of control (e.g., US Government data repositories)."
+  },
+  {
+    "id": 109,
+    "slide": "Chapter 2 (Slide 18): Data Collections",
+    "question": "How is Social Media Data typically facilitated for researchers and developers?",
+    "options": [
+      "Through centralized SQL warehouses",
+      "Through Application Programming Interfaces (APIs)",
+      "Through physical data centres",
+      "Through manual survey transcripts"
+    ],
+    "correctIndex": 1,
+    "explanation": "Social media companies provide Application Programming Interfaces (APIs), such as the Facebook Graph API, to facilitate collecting data for research or marketing purposes."
+  },
+  {
+    "id": 110,
+    "slide": "Chapter 2 (Slide 18): Data Collections",
+    "question": "Which emerging trend is closely associated with generating Multimodal Data?",
+    "options": [
+      "Traditional relational databases",
+      "The Internet of Things (IoT)",
+      "Print media archiving",
+      "Static spreadsheets"
+    ],
+    "correctIndex": 1,
+    "explanation": "As more devices connect to the Internet—creating the Internet of Things (IoT)—they generate and use large amounts of data, not all of which are traditional types like numbers and text."
+  },
+  {
+    "id": 111,
+    "slide": "Chapter 2 (Slide 18): Data Collections [Applied]",
+    "question": "A data science student needs a public dataset for a machine learning project and decides to search on Kaggle, UCI, or Data.gov. Which type of data collection are they primarily accessing?",
+    "options": [
+      "Proprietary sensor data",
+      "Open Data",
+      "Private social media data",
+      "Internal company logs"
+    ],
+    "correctIndex": 1,
+    "explanation": "Popular sites like Kaggle, UCI, Data.gov, World Bank, and UN Data provide publicly accessible datasets, which fall under Open Data."
+  },{
+    "id": 112,
+    "slide": "Chapter 3 (Slide 1): Continuous and Discrete",
+    "question": "What is the similarity between discrete and continuous datasets and variables?",
+    "options": [
+      "Both are qualitative data",
+      "Both are types of numerical data",
+      "Both are always binary",
+      "Both are unstructured text"
+    ],
+    "correctIndex": 1,
+    "explanation": "The similarity between discrete and continuous datasets and variables is that they are both types of numerical data, though whether the base data is discrete or continuous affects many statistical decisions."
+  },
+  {
+    "id": 113,
+    "slide": "Chapter 3 (Slide 2): Continuous and Discrete",
+    "question": "According to the comparison table, how is Discrete data categorized?",
+    "options": [
+      "Quantitative data",
+      "Qualitative / Categorical / Attribute data",
+      "Time series data",
+      "Unstructured data"
+    ],
+    "correctIndex": 1,
+    "explanation": "In the comparison table, Continuous data is categorized as Quantitative data, whereas Discrete data is categorized as Qualitative / Categorical / Attribute data (including Ordinal, Nominal, and Binary)."
+  },
+  {
+    "id": 114,
+    "slide": "Chapter 3 (Slide 2): Continuous and Discrete [Applied]",
+    "question": "A teacher records student test results strictly as \"Pass\" or \"Fail.\" According to the Continuous vs. Discrete table, which type of discrete data is this?",
+    "options": [
+      "Ordinal",
+      "Nominal",
+      "Binary",
+      "Continuous"
+    ],
+    "correctIndex": 2,
+    "explanation": "In the table, \"Pass / Fail\" under Test scores is an example of Binary discrete data (alongside other two-state options like On / Off or Fast / Slow)."
+  },
+  {
+    "id": 115,
+    "slide": "Chapter 3 (Slide 2): Continuous and Discrete [Applied]",
+    "question": "A researcher measures the brightness of a room in Lumens. According to the table, how is this measurement classified?",
+    "options": [
+      "Continuous (Quantitative)",
+      "Discrete (Ordinal)",
+      "Discrete (Nominal)",
+      "Discrete (Binary)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Measuring brightness in Lumens is listed under Continuous (Quantitative) data, whereas discrete equivalents would be \"Light, medium, dark\" (Ordinal) or \"On / Off\" (Binary)."
+  },
+  {
+    "id": 116,
+    "slide": "Chapter 3 (Slide 2): Continuous and Discrete [Applied]",
+    "question": "A quality control inspector logs product defects as either \"Oversized\" or \"Missing.\" According to the table, which type of discrete data is this?",
+    "options": [
+      "Ordinal",
+      "Nominal",
+      "Binary",
+      "Continuous"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Oversized, missing\" describes unordered categories of defects, which is classified as Nominal discrete data (whereas \"Number of cracks\" is Ordinal, and \"Good / Bad\" is Binary)."
+  },
+  {
+    "id": 117,
+    "slide": "Chapter 3 (Slide 2): Continuous and Discrete [Applied]",
+    "question": "A company categorizes its departments as \"HR,\" \"Legal,\" and \"IT,\" while also flagging employees as \"Exempt\" or \"Non-exempt.\" How are these two variables classified respectively?",
+    "options": [
+      "Ordinal and Continuous",
+      "Nominal and Binary",
+      "Continuous and Nominal",
+      "Binary and Ordinal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Department groups (\"HR, Legal, IT\") are Nominal discrete data, while two-state classifications (\"Exempt / Non-exempt\") are Binary discrete data."
+  },
+  {
+    "id": 118,
+    "slide": "Chapter 3 (Slide 2): Continuous and Discrete",
+    "question": "Which of the following represents the Continuous (Quantitative) measurement for \"Test scores\" rather than a Discrete one?",
+    "options": [
+      "Pass / Fail",
+      "F, D, C, B, A",
+      "Percent, number correct",
+      "Good / Bad"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Percent, number correct\" is listed under Continuous (Quantitative) units, whereas \"F, D, C, B, A\" is Ordinal and \"Pass / Fail\" is Binary."
+  },
+  {
+    "id": 119,
+    "slide": "Chapter 3 (Slide 2): Continuous and Discrete [Applied]",
+    "question": "A weather app displays the temperature as \"24°C\" on one screen and simply \"Hot\" on another. How do these two representations differ?",
+    "options": [
+      "24°C is Continuous; \"Hot\" is Discrete (Binary)",
+      "24°C is Discrete (Ordinal); \"Hot\" is Continuous",
+      "Both are Discrete (Nominal)",
+      "24°C is Discrete (Binary); \"Hot\" is Discrete (Nominal)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Temperature measured in \"Degrees C or F\" is Continuous (Quantitative) data, while \"Hot / Cold\" is Discrete (Binary) data."
+  },{
+    "id": 120,
+    "slide": "Chapter 3 (Slide 3): Discrete and Continuous Variables",
+    "question": "How is the value of a discrete variable obtained?",
+    "options": [
+      "By measuring",
+      "By counting",
+      "By estimating",
+      "By categorizing"
+    ],
+    "correctIndex": 1,
+    "explanation": "A discrete variable is a variable whose value is obtained by counting (e.g., the number of students present or the number of red marbles in a jar)."
+  },
+  {
+    "id": 121,
+    "slide": "Chapter 3 (Slide 3): Discrete and Continuous Variables",
+    "question": "What is a continuous variable?",
+    "options": [
+      "A quantity whose value never changes",
+      "A variable whose value is obtained by counting",
+      "A variable whose value is obtained by measuring",
+      "A variable restricted to whole numbers"
+    ],
+    "correctIndex": 2,
+    "explanation": "A continuous variable is a variable whose value is obtained by measuring, such as height, weight, or distance."
+  },
+  {
+    "id": 122,
+    "slide": "Chapter 3 (Slide 3): Discrete and Continuous Variables [Applied]",
+    "question": "A teacher records the number of heads when flipping three coins, as well as each student's grade level. What type of variables are these?",
+    "options": [
+      "Continuous variables",
+      "Discrete variables",
+      "Unstructured variables",
+      "Constant quantities"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both the number of heads when flipping coins and students' grade levels are examples of discrete variables."
+  },
+  {
+    "id": 123,
+    "slide": "Chapter 3 (Slide 3): Discrete and Continuous Variables [Applied]",
+    "question": "A researcher records the time it takes students to get to school and the distance travelled between classes. How are these variables classified?",
+    "options": [
+      "Discrete variables",
+      "Continuous variables",
+      "Nominal variables",
+      "Binary variables"
+    ],
+    "correctIndex": 1,
+    "explanation": "Time taken to get to school and distance travelled between classes are obtained by measuring, making them continuous variables."
+  },
+  {
+    "id": 124,
+    "slide": "Chapter 3 (Slide 4): Distribution",
+    "question": "What does a probability distribution provide?",
+    "options": [
+      "Expected variance of a sample",
+      "Cumulative sum of all variables",
+      "Probability of possible experiment outcomes",
+      "Frequency of outliers in a dataset"
+    ],
+    "correctIndex": 2,
+    "explanation": "A probability distribution is a mathematical function that provides the probability of occurrence of different possible outcomes in an experiment."
+  },
+  {
+    "id": 125,
+    "slide": "Chapter 3 (Slide 4): Distribution",
+    "question": "In statistics, what does a distribution show?",
+    "options": [
+      "Correlation between two variables",
+      "Mean and standard deviation only",
+      "Range between minimum and maximum",
+      "Possible variable values and their frequencies"
+    ],
+    "correctIndex": 3,
+    "explanation": "A distribution in statistics is a function that shows the possible values for a variable and how often they occur."
+  },
+  {
+    "id": 126,
+    "slide": "Chapter 3 (Slide 4): Distribution",
+    "question": "Why is a distribution commonly represented in a chart, even though it is not required to be?",
+    "options": [
+      "To make it easy to understand",
+      "To calculate exact probabilities",
+      "To normalize continuous variables",
+      "To eliminate sampling bias"
+    ],
+    "correctIndex": 0,
+    "explanation": "A distribution is not required to be in a chart (it may be a table or a group of people with associated probabilities), but it is represented in a chart to be easy to understand."
+  },
+  {
+    "id": 127,
+    "slide": "Chapter 3 (Slide 4): Distribution [Applied]",
+    "question": "A researcher records the ages of a group of people in a table along with the probability that someone in the group is under 10 years old, without creating any graph. Is this still considered a distribution?",
+    "options": [
+      "No, charts are strictly required",
+      "No, tables only show raw data",
+      "Yes, charts are not required",
+      "Yes, if converted to a histogram"
+    ],
+    "correctIndex": 2,
+    "explanation": "A distribution is not required to be in a chart; it can be represented as a table or a group of people with probabilities."
+  },{
+    "id": 128,
+    "slide": "Chapter 3 (Slide 5): Discrete & Continuous Distribution",
+    "question": "What does a probability distribution assign to each possibility of a random variable X?",
+    "options": [
+      "Frequency counts",
+      "Variance weights",
+      "Probability values",
+      "Cumulative ranges"
+    ],
+    "correctIndex": 2,
+    "explanation": "A probability distribution is a formula or table that assigns probability values to each possibility of a random variable X."
+  },
+  {
+    "id": 129,
+    "slide": "Chapter 3 (Slide 5): Discrete & Continuous Distribution",
+    "question": "How does a continuous distribution differ from a discrete distribution regarding the random variable X?",
+    "options": [
+      "X is limited to binary outcomes",
+      "X can take on an infinite, uncountable number of values",
+      "X must be represented in a table",
+      "X has a countable, typically finite number of values"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a continuous distribution, X can take on an infinite (uncountable) number of different values, whereas a discrete distribution limits X to a countable (typically finite) number of possible values."
+  },
+  {
+    "id": 130,
+    "slide": "Chapter 3 (Slide 5): Discrete & Continuous Distribution [Applied]",
+    "question": "A quality control model tracks the exact weight of manufactured bolts, which can take any value within a continuous range. Which distribution applies?",
+    "options": [
+      "Discrete distribution",
+      "Finite distribution",
+      "Nominal distribution",
+      "Continuous distribution"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because exact weight can take on an uncountable, infinite number of different values, it follows a continuous distribution."
+  },{
+    "id": 131,
+    "slide": "Chapter 3 (Slide 6): Probability of Range a-b",
+    "question": "How is the probability of a specific range (such as ages 30–40) calculated from a population?",
+    "options": [
+      "Total population divided by range count",
+      "Range count divided by total population",
+      "Range midpoint multiplied by total population",
+      "Total population minus range count"
+    ],
+    "correctIndex": 1,
+    "explanation": "The probability of a range is calculated by dividing the count of people in that range (n_{30-40}) by the total population count (N)."
+  },
+  {
+    "id": 132,
+    "slide": "Chapter 3 (Slide 7): Probability of Range a-b",
+    "question": "Why is \"age group\" considered a discrete value while \"age\" is not?",
+    "options": [
+      "Age group is measured in months and hours",
+      "Age is restricted to whole integers only",
+      "Everyone in the age column falls into a finite group",
+      "Age group can take on infinite decimal values"
+    ],
+    "correctIndex": 2,
+    "explanation": "Age is continuous because someone's exact age can be 21 years, 10 months, or 11 hours, whereas age group is a general, countable category that everyone in the age column must belong to."
+  },
+  {
+    "id": 133,
+    "slide": "Chapter 3 (Slide 8): Discrete & Continuous Distribution",
+    "question": "When flipping a coin twice, what is the probability of getting exactly 1 head (HT or TH)?",
+    "options": [
+      "0.25",
+      "0.75",
+      "1.00",
+      "0.50"
+    ],
+    "correctIndex": 3,
+    "explanation": "There are four equally likely outcomes (TT, HT, TH, HH), each representing 0.25; since HT and TH both result in 1 head, their combined probability is 0.50."
+  },
+  {
+    "id": 134,
+    "slide": "Chapter 3 (Slide 8): Discrete & Continuous Distribution",
+    "question": "In the two-coin flip experiment, why is the random variable X (number of heads) classified as a discrete random variable?",
+    "options": [
+      "Each outcome has an equal 0.25 probability",
+      "It can only take the values 0, 1, or 2",
+      "Coin flips are independent events",
+      "The total number of outcomes is even"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because the random variable X can only take on a countable, finite set of values (0, 1, or 2), it is a discrete random variable."
+  },
+  {
+    "id": 135,
+    "slide": "Chapter 3 (Slide 6): Probability of Range a-b [Applied]",
+    "question": "If a dataset of 2,000 people contains 300 individuals in the 20–30 age range, what is the probability of randomly selecting someone in that range?",
+    "options": [
+      "0.05",
+      "0.30",
+      "0.15",
+      "0.60"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dividing the range count (300) by the total population (2,000) gives 300 / 2000 = 0.15 (or 15%)."
+  },{
+    "id": 136,
+    "slide": "Chapter 3 (Slide 9): Continuous Distribution",
+    "question": "What does the Probability Density Function (PDF) describe for a continuous random variable?",
+    "options": [
+      "Exact count of discrete outcomes",
+      "Cumulative sum of point probabilities",
+      "Likelihood of a value within a range",
+      "Ratio of sample mean to variance"
+    ],
+    "correctIndex": 2,
+    "explanation": "The PDF is used to describe the likelihood of a continuous random variable taking on values within a range, where probability is defined as the area under the PDF's curve."
+  },
+  {
+    "id": 137,
+    "slide": "Chapter 3 (Slide 11): Continuous Distribution",
+    "question": "Why is the probability of a continuous random variable X equaling an exact single number (e.g., X = 190) always zero?",
+    "options": [
+      "The sample size is too small",
+      "A single point has no width or area",
+      "The PDF curve cannot reach zero",
+      "Continuous data excludes whole integers"
+    ],
+    "correctIndex": 1,
+    "explanation": "The probability that X equals an exact number is always 0 because the area under the curve at a single point with no width is zero; only value ranges can have a nonzero probability."
+  },
+  {
+    "id": 138,
+    "slide": "Chapter 3 (Slide 11): Continuous Distribution [Applied]",
+    "question": "In a continuous normal distribution of adult male weights, the shaded area between 160 and 170 pounds is 0.316. What does this value represent?",
+    "options": [
+      "31.6% of men weigh exactly 165 pounds",
+      "31.6% of men weigh outside this range",
+      "0.316% probability of weighing 160 pounds",
+      "31.6% probability of weighing 160–170 pounds"
+    ],
+    "correctIndex": 3,
+    "explanation": "The shaded area under the PDF curve between 160 and 170 pounds (0.316) directly represents the 31.6% probability that a randomly selected man weighs within that range."
+  },
+  {
+    "id": 139,
+    "slide": "Chapter 3 (Slide 10): Continuous Distribution [Applied]",
+    "question": "If a PDF curve for bank balances peaks at 0.5 at $10,000, what does this indicate?",
+    "options": [
+      "50% of people hold exactly $10,000",
+      "The range $9,500–$10,500 has zero area",
+      "Density peaks there, not exact-match count",
+      "Point probabilities must sum to 1.0"
+    ],
+    "correctIndex": 2,
+    "explanation": "A peak of 0.5 (50%) at $10,000 does not mean 50% of people have that exact balance; rather, it shows high density around that value, and unlike discrete data, PDF point values do not sum to 1."
+  },
+  {
+    "id": 140,
+    "slide": "Chapter 3 (Slide 12): Discrete Vs Continuous Distribution",
+    "question": "Why is it impossible to represent a continuous probability distribution in tabular form?",
+    "options": [
+      "Values are restricted to whole integers",
+      "Exact-value probabilities are always zero",
+      "Continuous variables lack a defined range",
+      "Tables cannot store decimal frequencies"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because the probability that a continuous random variable takes on any exact value is zero, it is impossible to list every possible value and its probability in a table."
+  },
+  {
+    "id": 141,
+    "slide": "Chapter 3 (Slide 12): Discrete Vs Continuous Distribution",
+    "question": "Instead of a table, how is a continuous probability distribution described?",
+    "options": [
+      "An expression or formula",
+      "A discrete frequency list",
+      "A binary outcome matrix",
+      "A finite set of bar heights"
+    ],
+    "correctIndex": 0,
+    "explanation": "Since a continuous probability distribution cannot be represented in tabular form, it is instead described using an expression or formula."
+  },
+  {
+    "id": 142,
+    "slide": "Chapter 3 (Slide 12): Discrete Vs Continuous Distribution [Applied]",
+    "question": "A data scientist is given a probability distribution written strictly as a mathematical formula rather than a table of outcomes. Which type of distribution is this?",
+    "options": [
+      "Nominal distribution",
+      "Discrete distribution",
+      "Continuous distribution",
+      "Binary distribution"
+    ],
+    "correctIndex": 2,
+    "explanation": "Continuous probability distributions cannot be represented in tabular form and are instead described using an expression or formula."
+  },{
+    "id": 143,
+    "slide": "Chapter 3 (Slide 13): Standard Deviation",
+    "question": "Why are the differences from the mean squared when calculating variance?",
+    "options": [
+      "To amplify extreme outliers",
+      "To convert discrete data to continuous",
+      "Because raw differences sum to zero",
+      "To normalize the sample size N"
+    ],
+    "correctIndex": 2,
+    "explanation": "Subtracting values below the mean gives negative results and above the mean gives positive results, so their total is zero; squaring each value avoids this and gives a logical number."
+  },
+  {
+    "id": 144,
+    "slide": "Chapter 3 (Slide 13): Standard Deviation",
+    "question": "Which statement accurately describes the Mean?",
+    "options": [
+      "Works only for continuous variables",
+      "Measures spread around the median",
+      "Requires squaring all data points",
+      "Works with continuous and discrete data"
+    ],
+    "correctIndex": 3,
+    "explanation": "The mean reflects the average of a dataset (sum of all values divided by n) and works with both continuous and discrete data."
+  },
+  {
+    "id": 145,
+    "slide": "Chapter 3 (Slide 13): Standard Deviation [Applied]",
+    "question": "A machine learning model achieves 99% accuracy on its training set but drops to 54% on new data. What does this indicate?",
+    "options": [
+      "Low variance and underfitting",
+      "High variance and overfitting",
+      "Zero variance in training features",
+      "Balanced bias-variance tradeoff"
+    ],
+    "correctIndex": 1,
+    "explanation": "High variance indicates the model is very sensitive to changes in training data, leading to overfitting (high accuracy on training data, low accuracy on new data)."
+  },
+  {
+    "id": 146,
+    "slide": "Chapter 3 (Slide 13): Standard Deviation [Applied]",
+    "question": "In the variance formula \\sum_{i=1}^{N} \\frac{(x_i - m)^2}{N}, what does m represent?",
+    "options": [
+      "The median of the dataset",
+      "The maximum observed value",
+      "The mean of the dataset",
+      "The margin of error"
+    ],
+    "correctIndex": 2,
+    "explanation": "In the variance formula, m represents the mean (average) of the dataset, and each value x_i is subtracted from m before squaring."
+  },
+  {
+    "id": 147,
+    "slide": "Chapter 3 (Slide 14): Standard Deviation",
+    "question": "Why is standard deviation often clearer and easier to interpret directly than variance?",
+    "options": [
+      "It removes all negative values",
+      "It uses the original data units",
+      "It ignores extreme outliers",
+      "It divides by the sample median"
+    ],
+    "correctIndex": 1,
+    "explanation": "Variance expresses dispersion in squared units of the original data, whereas standard deviation is its square root and provides a measure of dispersion in the original units."
+  },
+  {
+    "id": 148,
+    "slide": "Chapter 3 (Slide 14): Standard Deviation",
+    "question": "What does a small standard deviation indicate about a dataset?",
+    "options": [
+      "Significant variation in the data",
+      "The dataset has high skewness",
+      "Data points are close to the mean",
+      "The mean is equal to zero"
+    ],
+    "correctIndex": 2,
+    "explanation": "A small standard deviation means the data is very close to the mean, whereas a large standard deviation indicates significant variation in the data."
+  },
+  {
+    "id": 149,
+    "slide": "Chapter 3 (Slide 14): Standard Deviation [Applied]",
+    "question": "If a dataset's variance is 25 square meters, what is its standard deviation?",
+    "options": [
+      "625 meters",
+      "12.5 meters",
+      "5 meters",
+      "25 meters"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard deviation is the square root of the variance (\\sqrt{25} = 5) and is expressed in the original units (meters)."
+  },
+  {
+    "id": 150,
+    "slide": "Chapter 3 (Slide 14): Standard Deviation [Applied]",
+    "question": "A test has a mean score of 70 and a standard deviation of 8. What is the score at 1 standard deviation below the mean?",
+    "options": [
+      "78",
+      "54",
+      "86",
+      "62"
+    ],
+    "correctIndex": 3,
+    "explanation": "The 1st standard deviation below the mean is calculated by subtracting the standard deviation from the mean (70 - 8 = 62)."
+  },
+  {
+    "id": 151,
+    "slide": "Chapter 3 (Slide 15): Standard Deviation",
+    "question": "What does standard deviation tell us about a group of data points?",
+    "options": [
+      "Each individual's exact distance",
+      "Average deviation from the mean",
+      "The median of squared values",
+      "Total range between extremes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rather than focusing on each individual's deviation, standard deviation tells us how much the data points deviate from the mean value on average."
+  },
+  {
+    "id": 152,
+    "slide": "Chapter 3 (Slide 15): Standard Deviation [Applied]",
+    "question": "In the height example, the sum of squared deviations is 794 across 6 people. What does 794 / 6 = 132.3333 represent?",
+    "options": [
+      "The sample mean",
+      "The standard deviation",
+      "The variance",
+      "The average raw deviation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dividing the sum of squared deviations (794) by N (6) gives the variance (132.3333); taking its square root gives the standard deviation (11.5 cm)."
+  },
+  {
+    "id": 153,
+    "slide": "Chapter 3 (Slide 15): Standard Deviation [Applied]",
+    "question": "With a mean height of 155 cm and a standard deviation of 11.5 cm, which range falls within 1 standard deviation of the mean?",
+    "options": [
+      "143.5 cm to 166.5 cm",
+      "132.3 cm to 177.7 cm",
+      "149.0 cm to 161.0 cm",
+      "137.0 cm to 173.0 cm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Subtracting and adding 1 standard deviation (11.5 cm) from the mean (155 cm) gives 155 - 11.5 = 143.5 cm and 155 + 11.5 = 166.5 cm."
+  },
+  {
+    "id": 154,
+    "slide": "Chapter 3 (Slide 16): Standard Deviation Vs Variance",
+    "question": "How is Standard Deviation mathematically defined in relation to distance?",
+    "options": [
+      "Arithmetic mean of raw distances",
+      "Median of squared distances",
+      "Quadratic mean of the distance",
+      "Sum of absolute distances"
+    ],
+    "correctIndex": 2,
+    "explanation": "Standard deviation is defined as the quadratic mean (المتوسط التربيعي) of the distance, whereas variance is the squared standard deviation."
+  },
+  {
+    "id": 155,
+    "slide": "Chapter 3 (Slide 16): Standard Deviation Vs Variance",
+    "question": "Why is it advisable to use standard deviation rather than variance to describe data?",
+    "options": [
+      "It eliminates extreme outliers",
+      "It requires fewer data points",
+      "It avoids squaring the mean",
+      "It uses original units for easier interpretation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because the square root is taken, standard deviation is always in the same unit as the original data (e.g., cm), making interpretation easier than variance, which uses squared units (cm^2)."
+  },
+  {
+    "id": 156,
+    "slide": "Chapter 3 (Slide 16): Standard Deviation Vs Variance [Applied]",
+    "question": "A dataset of student heights measured in centimeters (cm) has a variance of 144 cm^2. What is the standard deviation?",
+    "options": [
+      "12 cm^2",
+      "12 cm",
+      "72 cm",
+      "144 cm"
+    ],
+    "correctIndex": 1,
+    "explanation": "Standard deviation is the square root of the variance (\\sqrt{144} = 12) and returns the measurement to the original data's unit (cm)."
+  },
+  {
+    "id": 157,
+    "slide": "Chapter 3 (Slide 17): Normal Distribution",
+    "question": "Which two parameters completely describe any normal distribution?",
+    "options": [
+      "Median and variance",
+      "Mode and range",
+      "Mean and standard deviation",
+      "Skewness and mean"
+    ],
+    "correctIndex": 2,
+    "explanation": "All normal distributions can be described by just two parameters: the mean (which marks the peak) and the standard deviation (which determines the width)."
+  },
+  {
+    "id": 158,
+    "slide": "Chapter 3 (Slide 17): Normal Distribution",
+    "question": "In a normal distribution, what determines the width of the symmetrical curve around its peak?",
+    "options": [
+      "The mode",
+      "The median",
+      "The sample size",
+      "The standard deviation"
+    ],
+    "correctIndex": 3,
+    "explanation": "The mean value is the distribution's peak, and the distribution falls symmetrically around the mean with its width determined by the standard deviation."
+  },
+  {
+    "id": 159,
+    "slide": "Chapter 3 (Slide 18): Normal Distribution",
+    "question": "Which relationship holds true at the peak of a normal distribution?",
+    "options": [
+      "Mean > Median > Mode",
+      "Mean = Mode = Median",
+      "Mode > Mean = Median",
+      "Median = Variance = Peak"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a normal distribution, the Mean, Mode, and Median are all equal and located at the peak."
+  },
+  {
+    "id": 160,
+    "slide": "Chapter 3 (Slide 18): Normal Distribution [Applied]",
+    "question": "In a normal distribution of student exam scores, approximately what percentage of observations fall between -1σ and +1σ from the mean?",
+    "options": [
+      "27.2%",
+      "34.1%",
+      "68.2%",
+      "95.4%"
+    ],
+    "correctIndex": 2,
+    "explanation": "The area between the negative and positive 1st standard deviation (-1σ to +1σ) is 34.1% + 34.1% = 68.2%."
+  },
+  {
+    "id": 161,
+    "slide": "Chapter 3 (Slide 18): Normal Distribution [Applied]",
+    "question": "A data point in a normal distribution falls in the 3rd standard deviation area, far from the mean where the observation percentage is around 1%. How is this point typically classified?",
+    "options": [
+      "As an outlier",
+      "As the peak value",
+      "As the median",
+      "As a discrete mode"
+    ],
+    "correctIndex": 0,
+    "explanation": "Observations in the 3rd standard deviation area (where the percentage is ~1%) are considered outliers (abnormal data) that are often removed in study cases."
+  },
+  {
+    "id": 162,
+    "slide": "Chapter 3 (Slide 17): Normal Distribution",
+    "question": "By what other names is the Normal distribution known?",
+    "options": [
+      "Binomial, Poisson, or cumulative function",
+      "Gaussian, Gauss distribution, or probability density function",
+      "Standard, variance, or discrete distribution",
+      "Uniform, linear, or frequency distribution"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Normal distribution is also known as the Gaussian, Gauss distribution, or probability density function."
+  },
+  {
+    "id": 163,
+    "slide": "Chapter 3 (Slide 18): Normal Distribution",
+    "question": "In the normal distribution diagram, what percentage of observations fall specifically within the 2nd standard deviation bands (between ±1σ and ±2σ)?",
+    "options": [
+      "13.6%",
+      "68.2%",
+      "27.2%",
+      "2.1%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each side between 1σ and 2σ accounts for 13.6%, making the total between the negative and positive 2nd standard deviation 27.2%."
+  },
+  {
+    "id": 164,
+    "slide": "Chapter 3 (Slide 18): Normal Distribution",
+    "question": "What happens to the observation percentage and standard deviation as data points move further away from the mean?",
+    "options": [
+      "Observation percent increases; standard deviation shrinks",
+      "Observation percent stays constant; standard deviation grows",
+      "Observation percent decreases; standard deviation shrinks",
+      "Observation percent decreases; standard deviation grows"
+    ],
+    "correctIndex": 3,
+    "explanation": "When moving far from the mean, the observation percentage becomes low and the standard deviation becomes bigger."
+  },
+  {
+    "id": 165,
+    "slide": "Chapter 3 (Slide 18): Normal Distribution [Applied]",
+    "question": "Why do data scientists frequently rely on the normal distribution, such as when evaluating a student's competence from their marks?",
+    "options": [
+      "It eliminates all outliers automatically",
+      "It converts discrete marks into binary data",
+      "It provides an optimal solution for possibilities",
+      "It requires the mean to equal zero"
+    ],
+    "correctIndex": 2,
+    "explanation": "Data scientists use the normal distribution because it appears to be an optimal solution where every possibility ends with a normal distribution (and while the mean is often 0, that is not always a condition)."
+  },
+  {
+    "id": 166,
+    "slide": "Chapter 3 (Slide 19): Skewness",
+    "question": "What does skewness measure in a statistical distribution?",
+    "options": [
+      "Spread around the median",
+      "Asymmetry from a normal distribution",
+      "Total area under the curve",
+      "Ratio of variance to mean"
+    ],
+    "correctIndex": 1,
+    "explanation": "Skewness is asymmetry in a statistical distribution where the curve appears distorted to the left or right, quantifying how much it differs from a normal distribution."
+  },
+  {
+    "id": 167,
+    "slide": "Chapter 3 (Slide 19): Skewness",
+    "question": "What is the skewness value of a normal distribution?",
+    "options": [
+      "1.0",
+      "-1.0",
+      "0",
+      "0.5"
+    ],
+    "correctIndex": 2,
+    "explanation": "A normal distribution is symmetrical and has a skew of zero."
+  },
+  {
+    "id": 168,
+    "slide": "Chapter 3 (Slide 19): Skewness",
+    "question": "Which type of skewness corresponds to a distribution with a \"Right Skew\" curve?",
+    "options": [
+      "Negative Skewness",
+      "Zero Skewness",
+      "Symmetrical Skewness",
+      "Positive Skewness"
+    ],
+    "correctIndex": 3,
+    "explanation": "Positive skewness corresponds to a Right Skew distribution, whereas negative skewness corresponds to a Left Skew distribution."
+  },
+  {
+    "id": 169,
+    "slide": "Chapter 3 (Slide 19): Skewness [Applied]",
+    "question": "Why is checking skewness considered a critical step for a data scientist working with a new dataset?",
+    "options": [
+      "It provides initial insights into the data",
+      "It automatically removes all outliers",
+      "It converts continuous data to discrete",
+      "It calculates the exact sample size"
+    ],
+    "correctIndex": 0,
+    "explanation": "Skewness gives data scientists first indications about the data they work with, helping them in the analysis and understanding of the data."
+  },
+  {
+    "id": 170,
+    "slide": "Chapter 3 (Slide 20): Positive Skewed or Right-Skewed",
+    "question": "In a positively skewed (right-skewed) distribution, where are most of the values grouped?",
+    "options": [
+      "Around the right tail",
+      "Evenly across both tails",
+      "Around the left tail",
+      "At the exact center"
+    ],
+    "correctIndex": 2,
+    "explanation": "In a positively skewed (right-skewed) distribution, most values are grouped around the left tail while the right tail is longer."
+  },
+  {
+    "id": 171,
+    "slide": "Chapter 3 (Slide 20): Positive Skewed or Right-Skewed",
+    "question": "Which tail is longer in a distribution with positive skewness?",
+    "options": [
+      "The left tail",
+      "The right tail",
+      "Both tails are equal",
+      "Neither tail extends outward"
+    ],
+    "correctIndex": 1,
+    "explanation": "A positively skewed distribution is also called right-skewed because its right tail is longer."
+  },
+  {
+    "id": 172,
+    "slide": "Chapter 3 (Slide 20): Positive Skewed or Right-Skewed [Applied]",
+    "question": "In a video game tournament, most players score poorly while only a few players achieve very high scores. What type of skewness does this score distribution show?",
+    "options": [
+      "Negative skewness",
+      "Zero skewness",
+      "Positive skewness",
+      "Symmetrical skewness"
+    ],
+    "correctIndex": 2,
+    "explanation": "Most players scoring poorly (grouped on the left) with only a few performing well (creating a long right tail) is an example of positive (right-skewed) skewness."
+  },
+  {
+    "id": 173,
+    "slide": "Chapter 3 (Slide 21): Negative Skewed or Left-Skewed",
+    "question": "In a negatively skewed (left-skewed) distribution, where are most of the values grouped?",
+    "options": [
+      "Around the left tail",
+      "On the right side of the graph",
+      "Evenly across both tails",
+      "Strictly at the zero mark"
+    ],
+    "correctIndex": 1,
+    "explanation": "In a negatively skewed (left-skewed) distribution, more values are grouped together on the right side (tail) of the distribution graph while the left tail is longer."
+  },
+  {
+    "id": 174,
+    "slide": "Chapter 3 (Slide 21): Negative Skewed or Left-Skewed",
+    "question": "What does a \"Zero Skewed\" (normal) distribution indicate about the mean?",
+    "options": [
+      "It is the least frequent value",
+      "It is smaller than the median",
+      "It is the most frequent data in the dataset",
+      "It lies on the far left tail"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zero skewed is the normal distribution, which means the mean is the most frequent data in the given dataset."
+  },
+  {
+    "id": 175,
+    "slide": "Chapter 3 (Slide 21): Negative Skewed or Left-Skewed [Applied]",
+    "question": "In a match, most players score 40+ runs while only a few players score less than 10 runs. What type of skewness does this distribution represent?",
+    "options": [
+      "Positive skewness",
+      "Zero skewness",
+      "Negative skewness",
+      "Symmetrical skewness"
+    ],
+    "correctIndex": 2,
+    "explanation": "When most values are high (40+ runs, grouped on the right) and only a few are low (less than 10 runs, forming a longer left tail), the distribution has negative (left-skewed) skewness."
+  },
+  {
+    "id": 176,
+    "slide": "Chapter 3 (Slide 23): Mean, Median, Mode",
+    "question": "What is the first step required when calculating the median of a dataset?",
+    "options": [
+      "Sum all values and divide by n",
+      "Order the values from smallest to largest",
+      "Square the difference from the mean",
+      "Identify the most frequent value"
+    ],
+    "correctIndex": 1,
+    "explanation": "To calculate the median, the first step is to order the values from smallest to largest so the middle value can be identified."
+  },
+  {
+    "id": 177,
+    "slide": "Chapter 3 (Slide 23): Mean, Median, Mode",
+    "question": "How is the median determined when a sorted dataset has an even number of observations?",
+    "options": [
+      "It is the average of the two middle values",
+      "It is the larger of the two middle values",
+      "It is the sum of all values divided by n",
+      "There is no median for even-sized sets"
+    ],
+    "correctIndex": 0,
+    "explanation": "If there is an even number of observations, the median is the average of the two middle values (e.g., (13 + 17) / 2 = 15)."
+  },
+  {
+    "id": 178,
+    "slide": "Chapter 3 (Slide 23): Mean, Median, Mode [Applied]",
+    "question": "Given the sorted dataset {4, 8, 12, 16, 20, 24}, what is the median?",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "15"
+    ],
+    "correctIndex": 1,
+    "explanation": "Because there are 6 (an even number of) observations, the median is the average of the two middle values: (12 + 16) / 2 = 14."
+  },
+  {
+    "id": 179,
+    "slide": "Chapter 3 (Slides 22-23): Mean, Median, Mode [Applied]",
+    "question": "In the right-skewed distribution shown in the slides, the Median is 66.1 while the Mean is 66.5. Why is the Mean greater than the Median here?",
+    "options": [
+      "The mean only uses discrete data",
+      "The median ignores the largest values",
+      "Higher values in the right tail pull the mean up",
+      "The median is always smaller than the mean"
+    ],
+    "correctIndex": 2,
+    "explanation": "In a right-skewed distribution, the longer right tail contains higher values that pull the mean (66.5) above the median (66.1), which remains at the middle of the ordered data."
+  },{
+    "id": 180,
+    "slide": "Chapter 3 (Slide 24): Mean, Median, Mode",
+    "question": "How is the \"Mode\" defined in a statistical dataset?",
+    "options": [
+      "The average of all values",
+      "The middle value when sorted",
+      "The most frequent number occurring",
+      "The difference between extremes"
+    ],
+    "correctIndex": 2,
+    "explanation": "The mode is the most frequent number occurring in the dataset, representing a hop or peak in the distribution."
+  },
+  {
+    "id": 181,
+    "slide": "Chapter 3 (Slide 25): Mean, Median, Mode",
+    "question": "In a right-skewed distribution, how does the mean compare to the median?",
+    "options": [
+      "The mean is always larger than the median",
+      "The mean is always smaller than the median",
+      "The mean and median are always equal",
+      "The mean is always equal to the mode"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a right-skewed distribution, the mean comes closer to the right tail and is always larger than the median (whereas in left skewness, the mean is always smaller than the median)."
+  },
+  {
+    "id": 182,
+    "slide": "Chapter 3 (Slide 25): Mean, Median, Mode",
+    "question": "When a dataset has a very high standard deviation or outliers, why is the median preferred over the mean?",
+    "options": [
+      "The median is easier to calculate",
+      "The median is not affected by outliers or high standard deviation",
+      "The median always equals the mode",
+      "The median removes all negative values"
+    ],
+    "correctIndex": 1,
+    "explanation": "The median is not affected by outliers or a high standard deviation, whereas the mean can be heavily pulled by outliers (the mean is best used when the standard deviation is low and logical)."
+  },
+  {
+    "id": 183,
+    "slide": "Chapter 3 (Slide 25): Mean, Median, Mode [Applied]",
+    "question": "A data scientist is analyzing a left-skewed dataset with many missing values and a high standard deviation. Why is using the median the best choice here?",
+    "options": [
+      "It is closer to the mode and most frequent data",
+      "It pulls the distribution toward the left tail",
+      "It increases the standard deviation",
+      "It guarantees the mean equals zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "In left skewness, using the median is best because it is closer to the mode, meaning it is closer to the high-population, most frequent data."
+  }
 ]
