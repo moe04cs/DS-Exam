@@ -2314,5 +2314,363 @@
     ],
     "correctIndex": 0,
     "explanation": "In left skewness, using the median is best because it is closer to the mode, meaning it is closer to the high-population, most frequent data."
+  },{
+    "id": 184,
+    "slide": "Chapter 4 (Slide 1): Population & Subset Data",
+    "question": "Why do researchers sometimes gather data from a subset of a population and use it as the general standard?",
+    "options": [
+      "To eliminate the need for participant groups",
+      "To overcome the limitations of a population",
+      "To ensure the data has zero skewness",
+      "To avoid extending results to the general population"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gathering data from a subset of a population and using it as the general standard helps overcome the limitations of studying an entire population."
+  },
+  {
+    "id": 185,
+    "slide": "Chapter 4 (Slide 1): Population & Subset Data",
+    "question": "How is the reliability of subset data increased during a study?",
+    "options": [
+      "By gathering the subset data from study participant groups",
+      "By excluding all participant populations",
+      "By limiting the study to a single individual",
+      "By ignoring the general population"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reliability of the data is increased by gathering the subset data from the study participant groups, allowing results to be extended to the general population."
+  },
+  {
+    "id": 186,
+    "slide": "Chapter 4 (Slide 1): Population & Subset Data [Applied]",
+    "question": "A medical team cannot survey every citizen in a country, so they collect data from several representative participant groups. What can they do with the findings from these subsets?",
+    "options": [
+      "Use them only for the specific groups surveyed",
+      "Discard them due to population limitations",
+      "Extend the study's results to the general population",
+      "Treat them as outliers"
+    ],
+    "correctIndex": 2,
+    "explanation": "It is possible to extend a study's results from different participant populations (subsets) to the general population."
+  }
+  ,
+  {
+    "id": 187,
+    "slide": "Chapter 4 (Slide 2): Sampling Distribution",
+    "question": "In statistics, what is a \"sample\"?",
+    "options": [
+      "The entire population being studied",
+      "A subset of a larger group created to be representative of the entire population",
+      "A probability distribution of all possible outcomes",
+      "An outlier removed from the dataset"
+    ],
+    "correctIndex": 1,
+    "explanation": "Subsets of populations are called samples; in its simplest shape, a sample is a subset of a larger group created to be representative of the entire population."
+  },
+  {
+    "id": 188,
+    "slide": "Chapter 4 (Slide 2): Sampling Distribution",
+    "question": "How is a \"sampling distribution\" defined?",
+    "options": [
+      "The total number of individuals in a population",
+      "The process of removing missing values from a dataset",
+      "The probability distribution of a statistic obtained by selecting random samples from a particular population",
+      "A graph showing only the median and mode of a single survey"
+    ],
+    "correctIndex": 2,
+    "explanation": "A sampling distribution is the probability distribution of a statistic obtained by selecting random samples from a particular population."
+  },
+  {
+    "id": 189,
+    "slide": "Chapter 4 (Slide 2): Sampling Distribution",
+    "question": "When creating a sampling distribution, what is the typical size of the samples taken relative to the population?",
+    "options": [
+      "Around 25% or less of the population (e.g., 10%)",
+      "Exactly 50% of the population",
+      "At least 75% of the population",
+      "100% of the population"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a sampling distribution, a huge number of samples are taken, each being around 25% or less of the population (for example, it could be 10%)."
+  },
+  {
+    "id": 190,
+    "slide": "Chapter 4 (Slide 3): Central Limit Theorem",
+    "question": "What is the Central Limit Theorem based on?",
+    "options": [
+      "Calculating the exact median of a single small sample",
+      "The idea of a sampling distribution for a large number of samples drawn from a population",
+      "Eliminating outliers from a skewed dataset",
+      "Measuring the variance of an entire population directly"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Central Limit Theorem is based on the idea of a sampling distribution, which is the statistical probability distribution for a large number of samples drawn from a population."
+  },
+  {
+    "id": 191,
+    "slide": "Chapter 4 (Slide 3): Central Limit Theorem [Applied]",
+    "question": "A university course has 15 sections with 50 students each, and you need to find the average grade. Why would you use the Central Limit Theorem instead of computing the average of every single student's grade?",
+    "options": [
+      "Computing the average of a large dataset is a difficult and time-consuming procedure",
+      "The standard average cannot be calculated for discrete grades",
+      "The Central Limit Theorem guarantees every section has the same mean",
+      "Standard averages are only valid for skewed distributions"
+    ],
+    "correctIndex": 0,
+    "explanation": "When dealing with a lot of data (like 15 sections of 50 students), figuring out each individual's grade to compute the standard average is difficult and time-consuming, making the Central Limit Theorem a practical solution."
+  },{
+    "id": 192,
+    "slide": "Chapter 4 (Slide 6): Central Limit Theorem",
+    "question": "Why is transforming a population or random distribution into a normal distribution considered so important in research?",
+    "options": [
+      "It eliminates the need to calculate sample means",
+      "It is the most important distribution in the world, and research across many fields shows that any experiment eventually ends up with a normal distribution",
+      "It ensures that all words or data points have the exact same length",
+      "It prevents the need for taking multiple samples"
+    ],
+    "correctIndex": 1,
+    "explanation": "The normal distribution is the most important distribution in the world and reflects many theorems, as research in many fields has found that any experiment or population ends up with a normal distribution."
+  },
+  {
+    "id": 193,
+    "slide": "Chapter 4 (Slide 6): Central Limit Theorem [Applied]",
+    "question": "You have a 500-page book where words range from 1 to 50 letters. If you treat each page as a sample, calculate the average word length (x̄) for each page, and combine all 500 samples, what will the resulting distribution look like?",
+    "options": [
+      "A normal distribution",
+      "A right-skewed distribution",
+      "A uniform distribution",
+      "A bimodal distribution"
+    ],
+    "correctIndex": 0,
+    "explanation": "Even though individual word lengths vary widely (from 1 to 50 letters), calculating the sample mean (x̄) for each of the 500 pages and summing those 500 samples will eventually form a normal distribution."
+  },
+  {
+    "id": 194,
+    "slide": "Chapter 4 (Slide 7): Third Theorem in Central Limit Theorem",
+    "question": "According to the Third Theorem of the Central Limit Theorem, how can the shape of the sampling distribution be determined?",
+    "options": [
+      "Only by taking at least 10,000 physical samples",
+      "Without actually sampling the population multiple times, using the properties of the population",
+      "By removing all outliers from the population first",
+      "By setting the sample size n equal to the population size"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Third Theorem states that the shape of the sampling distribution may be determined without actually sampling the population multiple times, because the properties of the population dictate its parameters."
+  },
+  {
+    "id": 195,
+    "slide": "Chapter 4 (Slide 7): Third Theorem in Central Limit Theorem",
+    "question": "In the Third Theorem, how does the mean of the sampling distribution (m_x̄) relate to the mean of the whole population (m)?",
+    "options": [
+      "m_x̄ = m / √n",
+      "m_x̄ = m × n",
+      "m_x̄ = m",
+      "m_x̄ = √m"
+    ],
+    "correctIndex": 2,
+    "explanation": "The mean of the sampling distribution is equal to the mean of the whole population (m_x̄ = m)."
+  },
+  {
+    "id": 196,
+    "slide": "Chapter 4 (Slide 7): Third Theorem in Central Limit Theorem [Applied]",
+    "question": "A population has a standard deviation (σ) of 20. If you draw samples of size n = 16, what is the standard deviation of the sampling distribution (σ_x̄)?",
+    "options": [
+      "5",
+      "1.25",
+      "4",
+      "80"
+    ],
+    "correctIndex": 0,
+    "explanation": "Using the formula σ_x̄ = σ / √n, we get σ_x̄ = 20 / √16 = 20 / 4 = 5."
+  },{
+    "id": 197,
+    "slide": "Chapter 4 (Slide 9): Central Limit Theorem Example",
+    "question": "What is the formula for the standard error (the standard deviation of the sample means)?",
+    "options": [
+      "σ × √n",
+      "σ / √n",
+      "σ / n",
+      "√n / σ"
+    ],
+    "correctIndex": 1,
+    "explanation": "The standard deviation of the sample means (standard error) is given by σ / √n, where σ is the population standard deviation and n is the sample size."
+  },
+  {
+    "id": 198,
+    "slide": "Chapter 4 (Slide 9): Central Limit Theorem Example",
+    "question": "According to the Central Limit Theorem example, as you take more random samples of students and calculate their averages, what do these averages form around the population mean (72.5)?",
+    "options": [
+      "A uniform distribution",
+      "A right-skewed distribution",
+      "A normal distribution",
+      "A bimodal distribution"
+    ],
+    "correctIndex": 2,
+    "explanation": "According to the CLT, as you take more samples and calculate their averages, those averages will form a normal distribution around the population mean (72.5)."
+  },
+  {
+    "id": 199,
+    "slide": "Chapter 4 (Slide 9): Central Limit Theorem Example [Applied]",
+    "question": "A class of 10 students has a population standard deviation (σ) of 14.43. If you take random samples of n = 4 students at a time, what is the standard error?",
+    "options": [
+      "3.608",
+      "28.86",
+      "7.215",
+      "14.43"
+    ],
+    "correctIndex": 2,
+    "explanation": "Using the formula Standard error = σ / √n, we get 14.43 / √4 = 14.43 / 2 = 7.215."
+  },{
+    "id": 200,
+    "slide": "Chapter 4 (Slide 10): Sample Size and the Central Limit Theorem",
+    "question": "Under what condition does the Central Limit Theorem apply regarding sample size (n)?",
+    "options": [
+      "Only when the sample size is as small as possible",
+      "Only when the sample size is sufficiently large",
+      "Regardless of whether the sample size is small or large",
+      "Only when each sample has a different sample size"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Central Limit Theorem only applies in cases where the sample size is sufficiently large; when the sample size is small, the mean in the sampling distribution will be non-normal."
+  },
+  {
+    "id": 201,
+    "slide": "Chapter 4 (Slide 10): Sample Size and the Central Limit Theorem",
+    "question": "How does a high sample size (n) affect the standard deviation of the sampling distribution?",
+    "options": [
+      "The standard deviation will be high, creating a wide spread",
+      "The standard deviation will be low, because there is not much spread in the samples' means",
+      "The standard deviation remains unchanged regardless of n",
+      "The standard deviation becomes equal to the population mean"
+    ],
+    "correctIndex": 1,
+    "explanation": "When n is high, the standard deviation will be low because there is not much spread in the samples' means, allowing it to estimate the population's mean precisely."
+  },
+  {
+    "id": 202,
+    "slide": "Chapter 4 (Slide 10): Sample Size and the Central Limit Theorem [Applied]",
+    "question": "A data analyst initially takes samples of size n = 5 and notices a wide spread in the sample means, making it hard to estimate the population mean accurately. If they increase the sample size to n = 200, what will happen?",
+    "options": [
+      "The standard deviation will increase, reducing precision",
+      "The sampling distribution will become less normal",
+      "The standard deviation will decrease, and the population mean will be estimated more precisely",
+      "The spread of the sample means will remain identical"
+    ],
+    "correctIndex": 2,
+    "explanation": "Increasing n lowers the standard deviation (reducing spread in the sample means), which estimates the population's mean precisely and makes the sampling distribution match a normal distribution more closely."
+  },{
+    "id": 203,
+    "slide": "Chapter 4 (Slide 11): Central Limit Theorem Examples",
+    "question": "In the retirement age example, why is the population distribution described as \"left-skewed\"?",
+    "options": [
+      "Most people retire at age 40, with a few retiring at 70",
+      "Most people retire around 65 years old, while a \"long tail\" of people retire considerably earlier (at 50 or 40)",
+      "The mean and median retirement ages are identical",
+      "The standard deviation is larger than the mean"
+    ],
+    "correctIndex": 1,
+    "explanation": "The distribution is left-skewed because most people retire within five years or less of the 65-year average, while a \"long tail\" of people retire much earlier at 50 or 40 years old."
+  },
+  {
+    "id": 204,
+    "slide": "Chapter 4 (Slide 11): Central Limit Theorem Examples [Applied]",
+    "question": "Given that the population mean retirement age is 65 years and the population standard deviation (σ) is 6 years, what would the standard error (σ_x̄) be if you took random samples of n = 36 retirees?",
+    "options": [
+      "6 years",
+      "1 year",
+      "36 years",
+      "0.16 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "Using the standard error formula σ_x̄ = σ / √n, we get 6 / √36 = 6 / 6 = 1 year."
+  },
+  {
+    "id": 205,
+    "slide": "Chapter 4 (Slide 11): Central Limit Theorem Examples [Applied]",
+    "question": "Even though the population distribution of retirement ages is left-skewed, what happens if you take a large number of sufficiently large random samples and plot their sample means?",
+    "options": [
+      "The sampling distribution will also be left-skewed",
+      "The sampling distribution will become normal, centered around 65 years",
+      "The sampling distribution will be centered around 40 years",
+      "The standard deviation of the sample means will be larger than 6 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "By the Central Limit Theorem, even when the population is left-skewed, the distribution of sample means for sufficiently large samples will be normal and centered around the population mean of 65 years."
+  },{
+    "id": 206,
+    "slide": "Chapter 4 (Slides 12-13): Calculating Standard Deviation",
+    "question": "What is the correct sequence of steps to calculate the population standard deviation (σ)?",
+    "options": [
+      "Calculate mean → square deviations from mean → sum squared deviations → divide by N → take square root",
+      "Sum all values → take square root → calculate mean → divide by N",
+      "Square each value → divide by N → subtract the mean → take square root",
+      "Calculate mean → divide by N → square deviations → sum squared deviations"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard deviation is calculated by finding the mean (μ), squaring each data point's deviation from the mean, summing those squared deviations, dividing by N (to get variance), and taking the square root of the variance."
+  },
+  {
+    "id": 207,
+    "slide": "Chapter 4 (Slides 12-13): Calculating Standard Deviation",
+    "question": "In the standard deviation calculation, how is the \"Variance\" obtained?",
+    "options": [
+      "By taking the square root of the mean",
+      "By dividing the sum of squared deviations by N",
+      "By multiplying the mean by N",
+      "By squaring the population mean"
+    ],
+    "correctIndex": 1,
+    "explanation": "Variance is calculated by summing all squared deviations from the mean and dividing by N (the total number of data points)."
+  },
+  {
+    "id": 208,
+    "slide": "Chapter 4 (Slides 12-13): Calculating Standard Deviation [Applied]",
+    "question": "If the sum of squared deviations for a population dataset of N = 5 values is 80, what is the population standard deviation (σ)?",
+    "options": [
+      "16",
+      "4",
+      "8.94",
+      "20"
+    ],
+    "correctIndex": 1,
+    "explanation": "First, find the variance by dividing the sum of squared deviations by N: 80 / 5 = 16. Then, take the square root of the variance: σ = √16 = 4."
+  },{
+    "id": 209,
+    "slide": "Chapter 4 (Slide 14): Small Sample Means",
+    "question": "When you repeatedly collect random samples of n = 5 retirees and calculate the average for each sample, what does the collection of those sample averages represent?",
+    "options": [
+      "The population standard deviation",
+      "The mean sampling distribution",
+      "The population median",
+      "The total variance"
+    ],
+    "correctIndex": 1,
+    "explanation": "Repeating the sampling process multiple times and calculating the average for each sample produces the mean sampling distribution."
+  },
+  {
+    "id": 210,
+    "slide": "Chapter 4 (Slide 15): Small Sample Means Histogram",
+    "question": "When taking repeated small samples (n = 5) from a left-skewed population, how does the histogram of the sample means compare to the original population?",
+    "options": [
+      "It is more normally distributed than the population, though it still has a bit of a left skew",
+      "It becomes completely right-skewed",
+      "It is identical in shape to the original population",
+      "It forms a perfectly symmetrical normal distribution with zero skew"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because the sample size is small (n = 5), the sampling distribution is more normally distributed than the population, but it still retains a bit of a left skew."
+  },
+  {
+    "id": 211,
+    "slide": "Chapter 4 (Slide 14): Small Sample Means [Applied]",
+    "question": "You randomly select a sample of n = 5 retirees with retirement ages of 68, 73, 70, 62, and 63. What is the mean of this sample?",
+    "options": [
+      "65.0 years",
+      "67.2 years",
+      "68.0 years",
+      "70.4 years"
+    ],
+    "correctIndex": 1,
+    "explanation": "The sample mean is calculated as (68 + 73 + 70 + 62 + 63) / 5 = 336 / 5 = 67.2 years."
   }
 ]
